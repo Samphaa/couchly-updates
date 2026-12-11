@@ -1,10 +1,10 @@
 {
   "release": {
     "product": "SpudPilot",
-    "version": "1.2.148",
-    "size": 130302242,
-    "sha256": "5bc5548b219582452c8d1bd7e83d6b9a24f8916bcbbe861e984bf2a96f054576",
-    "notes": "SpudPilot 1.2.148: improved mouse highlighting and clicks after switching windows or using a controller. Includes 90 FPS replay capture and right-click replay deletion. SpudAI is no longer bundled.",
+    "version": "1.2.149",
+    "size": 130302327,
+    "sha256": "92e062b8b8ce62d88775fba25c58f6c09c4aa93ae90c593de0a2a76ff68a174b",
+    "notes": "SpudPilot 1.2.149: improved mouse highlighting and clicks after returning from Capture Settings, including while recording settings are being saved.",
     "files": [
       {
         "path": "activation-store.cjs",
@@ -26,9 +26,9 @@
       },
       {
         "path": "app.js",
-        "sha256": "0610c2cb4578572d4d78e7eadb015cd32492fe5252c2bc2e9179bc0a54843027",
-        "size": 47916,
-        "packedSize": 13617
+        "sha256": "befbb246acf5b326cc3de3d1d8f18d23d61e660ffa7c32df1ea20bb47940f65e",
+        "size": 48374,
+        "packedSize": 13775
       },
       {
         "path": "appearance.cjs",
@@ -494,9 +494,9 @@
       },
       {
         "path": "RELEASE-NOTES.txt",
-        "sha256": "b84ad6840a3674c9ee5bb9c8ff4ed23dfdfe0395ddec030d61f5031e147f8a57",
-        "size": 196,
-        "packedSize": 165
+        "sha256": "d7c920dd30f994f3660349dcfb4518029a8dc80a0e850b67966d2fe2c41e4585",
+        "size": 77,
+        "packedSize": 95
       },
       {
         "path": "replay-hotkey.cjs",
@@ -584,7 +584,7 @@
       },
       {
         "path": "START-HERE.txt",
-        "sha256": "819e5e321c9b6599c5f22b872cae284c9ef4b4b0b3e504e355bbc0523faabee8",
+        "sha256": "fcfdb62ae1f8e63c57a904679788a2fc741f1f00a9ee8aad82caa4a5b3c8543f",
         "size": 7006,
         "packedSize": 3296
       },
@@ -1094,7 +1094,7 @@
       },
       {
         "path": "version.json",
-        "sha256": "b0260c9d4431ea6014d6dd91ce13c8c9263acc6a32ad259596308780c0ac8c36",
+        "sha256": "e605ee1ddf317ff3079f06662b80079e7559a28d8eb5ee79f422ae77cc3a0a2d",
         "size": 163,
         "packedSize": 138
       },
@@ -1136,9 +1136,9 @@
       },
       {
         "path": "SHA256SUMS.json",
-        "sha256": "e40920e5e415b8f1a4276f31a7b04e1877a5faa3165c72cd213db07ff3feea54",
+        "sha256": "1946b3dc2101544746a539214f2e8ac67da1f18ba04e54f03111736ea0ef6d7b",
         "size": 18460,
-        "packedSize": 8671
+        "packedSize": 8673
       }
     ]
   }
