@@ -1,10 +1,10 @@
 {
   "release": {
     "product": "SpudPilot",
-    "version": "1.2.139",
-    "size": 130301947,
-    "sha256": "fc64b09b043c7ad14cdb10415afe85092a33f81fd970d8035f7b32c2969288da",
-    "notes": "SpudPilot 1.2.139: adds ChatGPT to Tools with installed-app detection and browser fallback; Esc opens Settings; Alt + < saves replays on Finnish/ISO keyboards, alongside R1 + Triangle. Includes SpudRun scenery, shoreline, vegetation and driving refinements, slower traffic difficulty progression, and interface cleanup. Frame generation and Xbox controller mode are not shown in Settings. Existing activation, settings and game progress are preserved.",
+    "version": "1.2.148",
+    "size": 130302242,
+    "sha256": "5bc5548b219582452c8d1bd7e83d6b9a24f8916bcbbe861e984bf2a96f054576",
+    "notes": "SpudPilot 1.2.148: improved mouse highlighting and clicks after switching windows or using a controller. Includes 90 FPS replay capture and right-click replay deletion. SpudAI is no longer bundled.",
     "files": [
       {
         "path": "activation-store.cjs",
@@ -26,9 +26,9 @@
       },
       {
         "path": "app.js",
-        "sha256": "e4dbe8e96487045e4e9bc41f44344003b26549ef1067e1a3f775c77a25537b19",
-        "size": 47301,
-        "packedSize": 13454
+        "sha256": "0610c2cb4578572d4d78e7eadb015cd32492fe5252c2bc2e9179bc0a54843027",
+        "size": 47916,
+        "packedSize": 13617
       },
       {
         "path": "appearance.cjs",
@@ -386,9 +386,9 @@
       },
       {
         "path": "index.html",
-        "sha256": "c8cccfa66fda1bd3f4b3fe7731cd046b5dcd6b0fccf921659d2acf67e329029a",
-        "size": 20148,
-        "packedSize": 5525
+        "sha256": "942b6af1b3f7a4fe1e9de7f67e4c492ca3d9452ea12ac3b3212cf7a54d1acea5",
+        "size": 20038,
+        "packedSize": 5518
       },
       {
         "path": "installed-apps.cjs",
@@ -458,9 +458,9 @@
       },
       {
         "path": "open-windows.js",
-        "sha256": "3586da9fca6357e315a0805aaec38f1d6026c366499337bf83676d3af37b1f61",
-        "size": 6307,
-        "packedSize": 2328
+        "sha256": "38f222ebbe30a0f78304a36403932c544f980680107af51d9ea36cd12606f49b",
+        "size": 6290,
+        "packedSize": 2317
       },
       {
         "path": "pick-application.cjs",
@@ -494,9 +494,9 @@
       },
       {
         "path": "RELEASE-NOTES.txt",
-        "sha256": "7ca1bf480d5440618d89fe92364fdec1f8cf618e9b6c5739e0b5106398148867",
-        "size": 176,
-        "packedSize": 161
+        "sha256": "b84ad6840a3674c9ee5bb9c8ff4ed23dfdfe0395ddec030d61f5031e147f8a57",
+        "size": 196,
+        "packedSize": 165
       },
       {
         "path": "replay-hotkey.cjs",
@@ -506,9 +506,9 @@
       },
       {
         "path": "replay-recorder.cjs",
-        "sha256": "092e69c1b8b188ebd4f8602f221cdf059cc0d315c9933f7fc11581b662392d04",
-        "size": 7623,
-        "packedSize": 2919
+        "sha256": "655b82907e7c826357743e8da4f488af63706a742dae06b6aa278299b210ea73",
+        "size": 7654,
+        "packedSize": 2937
       },
       {
         "path": "replay-removal.cjs",
@@ -584,7 +584,7 @@
       },
       {
         "path": "START-HERE.txt",
-        "sha256": "663a607d822690c934d74f7157e10a87ed5cf59b90ccd043d3b09fa7a119bbc9",
+        "sha256": "819e5e321c9b6599c5f22b872cae284c9ef4b4b0b3e504e355bbc0523faabee8",
         "size": 7006,
         "packedSize": 3296
       },
@@ -608,9 +608,9 @@
       },
       {
         "path": "style.css",
-        "sha256": "d43ea08af1deffc410e41e06fb8e1569ad7a500611dd73d2cf4a6d9937b6e218",
-        "size": 46501,
-        "packedSize": 11522
+        "sha256": "b051996e5767f0d3e333a027e58127fc8ccf8ec90c75dfa70669fce17d414dcc",
+        "size": 46832,
+        "packedSize": 11607
       },
       {
         "path": "theme-init.js",
@@ -908,15 +908,15 @@
       },
       {
         "path": "tools/recorder/WindowReplay.cs",
-        "sha256": "20dc2dacd44045319a50ee95352b95dbfe7f27aa4ba64415fb4a4cf600b1a742",
-        "size": 8822,
-        "packedSize": 3448
+        "sha256": "eff565a21a5fc09dea0f07d40f4e02d726a5c8530d9e323ab4236e0eadf0665e",
+        "size": 8845,
+        "packedSize": 3462
       },
       {
         "path": "tools/recorder/WindowReplay.exe",
-        "sha256": "c301ca80f32d878e3dac14ce1abafcee703f88d4b8adc49f6e20477ed0d1af0b",
+        "sha256": "06530af0ed467f03e4aa87fb0459fdaa5c5964781685f23d356291ce2a9299cd",
         "size": 20480,
-        "packedSize": 9629
+        "packedSize": 9663
       },
       {
         "path": "tools/ReplayHotkey.cs",
@@ -1094,9 +1094,9 @@
       },
       {
         "path": "version.json",
-        "sha256": "9a73278904355658075a116da80f19ace7c099147f7ac9615d9085c1c8a9fc61",
+        "sha256": "b0260c9d4431ea6014d6dd91ce13c8c9263acc6a32ad259596308780c0ac8c36",
         "size": 163,
-        "packedSize": 137
+        "packedSize": 138
       },
       {
         "path": "video-captures.cjs",
@@ -1106,9 +1106,9 @@
       },
       {
         "path": "VIDEO-CAPTURES.txt",
-        "sha256": "82ef4b2479de7fddced39e1749daab23044988e22945ea2229469d6bd374803b",
-        "size": 2013,
-        "packedSize": 1028
+        "sha256": "766be3fb4e7d7b388c1a9472aef994b418183c47b2254bf863855eedcac5f89a",
+        "size": 2017,
+        "packedSize": 1031
       },
       {
         "path": "whatsapp.cjs",
@@ -1136,9 +1136,9 @@
       },
       {
         "path": "SHA256SUMS.json",
-        "sha256": "4b0949e65f222f3eefe926128239d5c27c4e2d05a7c66212cbc82020a164cffb",
+        "sha256": "e40920e5e415b8f1a4276f31a7b04e1877a5faa3165c72cd213db07ff3feea54",
         "size": 18460,
-        "packedSize": 8663
+        "packedSize": 8671
       }
     ]
   }
