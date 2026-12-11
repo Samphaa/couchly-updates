@@ -1,10 +1,10 @@
 {
   "release": {
     "product": "SpudPilot",
-    "version": "1.2.149",
-    "size": 130302327,
-    "sha256": "92e062b8b8ce62d88775fba25c58f6c09c4aa93ae90c593de0a2a76ff68a174b",
-    "notes": "SpudPilot 1.2.149: improved mouse highlighting and clicks after returning from Capture Settings, including while recording settings are being saved.",
+    "version": "1.2.154",
+    "size": 130303909,
+    "sha256": "4be458acd74ee903bb3e2683c8511c056d05c4a52b3792d8b6ba728d3741de04",
+    "notes": "SpudPilot 1.2.154: SpudRun and SpudPilot now feature full-width game previews with soft edges and smooth transitions. A desktop shortcut is created on first launch.",
     "files": [
       {
         "path": "activation-store.cjs",
@@ -109,6 +109,18 @@
         "packedSize": 1811
       },
       {
+        "path": "desktop-shortcut.cjs",
+        "sha256": "760c310c0bdb172e601714a2fa6eb85dc8cd36405fad353abd28f933bf8e5d78",
+        "size": 777,
+        "packedSize": 469
+      },
+      {
+        "path": "DesktopShortcut.ps1",
+        "sha256": "7baa7d965730a1e22b1868517cd4b12d31ef6efe0df7f450be29f3716f2b2418",
+        "size": 1072,
+        "packedSize": 505
+      },
+      {
         "path": "displays.cjs",
         "sha256": "98f5b32cd67bbe8871d58fee26fb07c3e63334335d248ddef1438947705daa12",
         "size": 1206,
@@ -158,9 +170,9 @@
       },
       {
         "path": "game-preview.js",
-        "sha256": "387d3edba9c8c436e586fd13bf17c7194d042516f752c196147cfea3afe575de",
-        "size": 4941,
-        "packedSize": 1839
+        "sha256": "9a926d3e68c298231eb5b2dc55ba2d48f139205fd52fca828bf3c5c7ab06a8c9",
+        "size": 5112,
+        "packedSize": 1903
       },
       {
         "path": "games/spudpilot/assets/blaster.js",
@@ -494,9 +506,9 @@
       },
       {
         "path": "RELEASE-NOTES.txt",
-        "sha256": "d7c920dd30f994f3660349dcfb4518029a8dc80a0e850b67966d2fe2c41e4585",
-        "size": 77,
-        "packedSize": 95
+        "sha256": "3068b95a97855f7467153841fe8d8f07186d826f04f9b4f0adfae129fbfe3c42",
+        "size": 78,
+        "packedSize": 87
       },
       {
         "path": "replay-hotkey.cjs",
@@ -548,9 +560,9 @@
       },
       {
         "path": "server.cjs",
-        "sha256": "1ac1878c433b71bed47aab2401833bbe96d8e955b1b1187ff9734b978ffac261",
-        "size": 19674,
-        "packedSize": 5834
+        "sha256": "5730166273f814549cba2d0c9c0fc1e1332f410873389bcdba7cb25a2c5c9cab",
+        "size": 19811,
+        "packedSize": 5872
       },
       {
         "path": "share-recall.cjs",
@@ -584,9 +596,9 @@
       },
       {
         "path": "START-HERE.txt",
-        "sha256": "fcfdb62ae1f8e63c57a904679788a2fc741f1f00a9ee8aad82caa4a5b3c8543f",
-        "size": 7006,
-        "packedSize": 3296
+        "sha256": "592ba5966db3d90aab030b3756e3793bfbab8077ada167ad31a2d844eb8a56bc",
+        "size": 7083,
+        "packedSize": 3323
       },
       {
         "path": "Start-SpudPilot.cmd",
@@ -1094,9 +1106,9 @@
       },
       {
         "path": "version.json",
-        "sha256": "e605ee1ddf317ff3079f06662b80079e7559a28d8eb5ee79f422ae77cc3a0a2d",
+        "sha256": "7f8e44ac1a8426bff67e94ae8e77de2f2a13d2c41262d65802cc5b5828b45d34",
         "size": 163,
-        "packedSize": 138
+        "packedSize": 137
       },
       {
         "path": "video-captures.cjs",
@@ -1136,9 +1148,9 @@
       },
       {
         "path": "SHA256SUMS.json",
-        "sha256": "1946b3dc2101544746a539214f2e8ac67da1f18ba04e54f03111736ea0ef6d7b",
-        "size": 18460,
-        "packedSize": 8673
+        "sha256": "0e68757c88747e243edf16def5891071e2ad746bcf1fc1c1249134b1aa9e10f6",
+        "size": 18647,
+        "packedSize": 8771
       }
     ]
   }
