@@ -1,10 +1,10 @@
 {
   "release": {
     "product": "SpudPilot",
-    "version": "1.2.154",
-    "size": 130303909,
-    "sha256": "4be458acd74ee903bb3e2683c8511c056d05c4a52b3792d8b6ba728d3741de04",
-    "notes": "SpudPilot 1.2.154: SpudRun and SpudPilot now feature full-width game previews with soft edges and smooth transitions. A desktop shortcut is created on first launch.",
+    "version": "1.2.156",
+    "size": 131484086,
+    "sha256": "c5600c793cb177f0c788364049c46a7b0a600aa8f115af9eceeced94685e4c53",
+    "notes": "SpudPilot 1.2.156: Netflix and HBO Max are back in Media. SpudPilot opens web links in Brave when available and offers optional Brave setup if missing. Your Windows default browser stays unchanged.",
     "files": [
       {
         "path": "activation-store.cjs",
@@ -26,9 +26,9 @@
       },
       {
         "path": "app.js",
-        "sha256": "befbb246acf5b326cc3de3d1d8f18d23d61e660ffa7c32df1ea20bb47940f65e",
-        "size": 48374,
-        "packedSize": 13775
+        "sha256": "1af645d6893d2a6923b1606e361d4887c0226ecefb9401772cba8318ad228bb6",
+        "size": 49484,
+        "packedSize": 14057
       },
       {
         "path": "appearance.cjs",
@@ -65,6 +65,12 @@
         "sha256": "4d950025d88cfece887e97a859d78a37eb507a75db128b828c8192ea0d51b2db",
         "size": 2339,
         "packedSize": 927
+      },
+      {
+        "path": "brave.cjs",
+        "sha256": "651a7a8a5af0fbde8ac0901498b1934cde4ed4112273480e20c7f40a1b876090",
+        "size": 1631,
+        "packedSize": 859
       },
       {
         "path": "browser-launch.cjs",
@@ -398,9 +404,9 @@
       },
       {
         "path": "index.html",
-        "sha256": "942b6af1b3f7a4fe1e9de7f67e4c492ca3d9452ea12ac3b3212cf7a54d1acea5",
-        "size": 20038,
-        "packedSize": 5518
+        "sha256": "5ec6a0682c366d040d5a151904e060fbc36d5c7625918a3ff7814df2df261f1c",
+        "size": 20432,
+        "packedSize": 5634
       },
       {
         "path": "installed-apps.cjs",
@@ -506,9 +512,9 @@
       },
       {
         "path": "RELEASE-NOTES.txt",
-        "sha256": "3068b95a97855f7467153841fe8d8f07186d826f04f9b4f0adfae129fbfe3c42",
-        "size": 78,
-        "packedSize": 87
+        "sha256": "f2b10f14d05a9eb6b573e3cff29464ad87c601968cbfdc785ca0ef75c86d31c4",
+        "size": 56,
+        "packedSize": 76
       },
       {
         "path": "replay-hotkey.cjs",
@@ -560,9 +566,9 @@
       },
       {
         "path": "server.cjs",
-        "sha256": "5730166273f814549cba2d0c9c0fc1e1332f410873389bcdba7cb25a2c5c9cab",
-        "size": 19811,
-        "packedSize": 5872
+        "sha256": "c977f8406de4c5012a7ba0d390bb47fa347bb7819b12ab48fbd1d3c123f92d97",
+        "size": 20566,
+        "packedSize": 6061
       },
       {
         "path": "share-recall.cjs",
@@ -596,9 +602,9 @@
       },
       {
         "path": "START-HERE.txt",
-        "sha256": "592ba5966db3d90aab030b3756e3793bfbab8077ada167ad31a2d844eb8a56bc",
-        "size": 7083,
-        "packedSize": 3323
+        "sha256": "e223ac780d53ea6ddf341480e21e69c93845ee72c2e3a88e5eaf3d28f2fc7258",
+        "size": 7320,
+        "packedSize": 3427
       },
       {
         "path": "Start-SpudPilot.cmd",
@@ -647,6 +653,12 @@
         "sha256": "0f6b35e827d904f58f5e65f8a7d17fbe5fa72fcac0b9ba5ecaaf0d1568d279ef",
         "size": 17920,
         "packedSize": 8347
+      },
+      {
+        "path": "tools/BraveBrowserSetup.exe",
+        "sha256": "6f27dffcef13d17f74d8f559ebc6d4303c1dff0512e8ccf75a1f954604fd821a",
+        "size": 1278304,
+        "packedSize": 1181463
       },
       {
         "path": "tools/BrowserLauncher.exe",
@@ -1106,9 +1118,9 @@
       },
       {
         "path": "version.json",
-        "sha256": "7f8e44ac1a8426bff67e94ae8e77de2f2a13d2c41262d65802cc5b5828b45d34",
+        "sha256": "04020b3075d0e52624ac9f38cc8886119e868f862982eafed3ce59b5ceaf51c4",
         "size": 163,
-        "packedSize": 137
+        "packedSize": 138
       },
       {
         "path": "video-captures.cjs",
@@ -1148,9 +1160,9 @@
       },
       {
         "path": "SHA256SUMS.json",
-        "sha256": "0e68757c88747e243edf16def5891071e2ad746bcf1fc1c1249134b1aa9e10f6",
-        "size": 18647,
-        "packedSize": 8771
+        "sha256": "f92f35f5a6d13cee8c94d46d28b483d94fc5db4c4d68ca86bbaddd0ac0d953dc",
+        "size": 18831,
+        "packedSize": 8863
       }
     ]
   }
