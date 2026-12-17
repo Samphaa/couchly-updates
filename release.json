@@ -1,10 +1,10 @@
 {
   "release": {
     "product": "SpudPilot",
-    "version": "1.2.156",
-    "size": 131484086,
-    "sha256": "c5600c793cb177f0c788364049c46a7b0a600aa8f115af9eceeced94685e4c53",
-    "notes": "SpudPilot 1.2.156: Netflix and HBO Max are back in Media. SpudPilot opens web links in Brave when available and offers optional Brave setup if missing. Your Windows default browser stays unchanged.",
+    "version": "1.2.163",
+    "size": 134380371,
+    "sha256": "47ae86e3640137318aa88b1eef242a0b0260bff45faa9e2d63d4bb89f50cf76a",
+    "notes": "SpudPilot 1.2.163 adds five-minute snooze for reminders and a larger reminder logo that follows the selected theme.",
     "files": [
       {
         "path": "activation-store.cjs",
@@ -26,9 +26,9 @@
       },
       {
         "path": "app.js",
-        "sha256": "1af645d6893d2a6923b1606e361d4887c0226ecefb9401772cba8318ad228bb6",
-        "size": 49484,
-        "packedSize": 14057
+        "sha256": "dc46c42a1e077f5506a41b5994b7638096896c571b65e9f4e1b000b9d15b8769",
+        "size": 54445,
+        "packedSize": 15334
       },
       {
         "path": "appearance.cjs",
@@ -404,9 +404,9 @@
       },
       {
         "path": "index.html",
-        "sha256": "5ec6a0682c366d040d5a151904e060fbc36d5c7625918a3ff7814df2df261f1c",
-        "size": 20432,
-        "packedSize": 5634
+        "sha256": "436c98f1e7842b91e723c986874d9a72b72f1426bca9b19e1551a1e5bf2e05fd",
+        "size": 21760,
+        "packedSize": 5970
       },
       {
         "path": "installed-apps.cjs",
@@ -512,9 +512,9 @@
       },
       {
         "path": "RELEASE-NOTES.txt",
-        "sha256": "f2b10f14d05a9eb6b573e3cff29464ad87c601968cbfdc785ca0ef75c86d31c4",
-        "size": 56,
-        "packedSize": 76
+        "sha256": "3694c32e5fe3193a59caedc2121ffb0fafdd7a5b9681f07220760ba901f63642",
+        "size": 113,
+        "packedSize": 116
       },
       {
         "path": "replay-hotkey.cjs",
@@ -566,9 +566,9 @@
       },
       {
         "path": "server.cjs",
-        "sha256": "c977f8406de4c5012a7ba0d390bb47fa347bb7819b12ab48fbd1d3c123f92d97",
-        "size": 20566,
-        "packedSize": 6061
+        "sha256": "15de865f37788dfb0888fb2ee8d35de6cd661a6fe9ab821b5bff1994b4dca4b6",
+        "size": 21620,
+        "packedSize": 6293
       },
       {
         "path": "share-recall.cjs",
@@ -602,7 +602,7 @@
       },
       {
         "path": "START-HERE.txt",
-        "sha256": "e223ac780d53ea6ddf341480e21e69c93845ee72c2e3a88e5eaf3d28f2fc7258",
+        "sha256": "85de5cc0da1048189b330857c9bf75a77533bded05ea50264c065bdab23ead81",
         "size": 7320,
         "packedSize": 3427
       },
@@ -626,9 +626,9 @@
       },
       {
         "path": "style.css",
-        "sha256": "b051996e5767f0d3e333a027e58127fc8ccf8ec90c75dfa70669fce17d414dcc",
-        "size": 46832,
-        "packedSize": 11607
+        "sha256": "49f5c199d56214f2b180a5e1ae54f38341225bf46fa3aa54fdd506175c806c4a",
+        "size": 48850,
+        "packedSize": 11979
       },
       {
         "path": "theme-init.js",
@@ -1118,7 +1118,7 @@
       },
       {
         "path": "version.json",
-        "sha256": "04020b3075d0e52624ac9f38cc8886119e868f862982eafed3ce59b5ceaf51c4",
+        "sha256": "8b5ea38accc9120497132e178172becea44193bdad0ac02615703998fdcefe7f",
         "size": 163,
         "packedSize": 138
       },
@@ -1160,7 +1160,7 @@
       },
       {
         "path": "SHA256SUMS.json",
-        "sha256": "f92f35f5a6d13cee8c94d46d28b483d94fc5db4c4d68ca86bbaddd0ac0d953dc",
+        "sha256": "c06253ae71e81ba2749bb2dffcf7ae6aab0691ddad4c93713c1a680e14944d38",
         "size": 18831,
         "packedSize": 8863
       }
