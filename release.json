@@ -1,1169 +1,1091 @@
 {
-  "release": {
-    "product": "SpudPilot",
-    "version": "1.2.163",
-    "size": 134380371,
-    "sha256": "47ae86e3640137318aa88b1eef242a0b0260bff45faa9e2d63d4bb89f50cf76a",
-    "notes": "SpudPilot 1.2.163 adds five-minute snooze for reminders and a larger reminder logo that follows the selected theme.",
-    "files": [
-      {
-        "path": "activation-store.cjs",
-        "sha256": "66e3d145cfeb216a4b43a6c13dee25dee66c4dcc8dd26bf0c3b37823a65f1d88",
-        "size": 658,
-        "packedSize": 417
-      },
-      {
-        "path": "app-catalog.cjs",
-        "sha256": "98eb0610da14c74d8926161cf33dd315cc00cbc67f42d8d6b447c07626f622ac",
-        "size": 914,
-        "packedSize": 496
-      },
-      {
-        "path": "app-launch.cjs",
-        "sha256": "d66061eafed501eda06c961d8064d24ac2212bce7c33451175957588a032717a",
-        "size": 1223,
-        "packedSize": 649
-      },
-      {
-        "path": "app.js",
-        "sha256": "dc46c42a1e077f5506a41b5994b7638096896c571b65e9f4e1b000b9d15b8769",
-        "size": 54445,
-        "packedSize": 15334
-      },
-      {
-        "path": "appearance.cjs",
-        "sha256": "fffb2937a7470342a9a9b5b09d0b99cac97f6cc4929297a55c6a55c7c7cefdb0",
-        "size": 608,
-        "packedSize": 407
-      },
-      {
-        "path": "Apply-Update.ps1",
-        "sha256": "5ba6da9eb14520566e1c50a34e37dd8309ce90f21e1f11672d7dcc9221ee0847",
-        "size": 9798,
-        "packedSize": 3263
-      },
-      {
-        "path": "artwork-cache.cjs",
-        "sha256": "0cb4ebafc0fb30407002c7a49e06223ea84b530dbf429cef6b4881bc6e5279ff",
-        "size": 1878,
-        "packedSize": 913
-      },
-      {
-        "path": "artwork.cjs",
-        "sha256": "134141ba9ef8892816cd113d187a84c1d9fa580bc8a803c9e080c572c7b5848b",
-        "size": 3248,
-        "packedSize": 1314
-      },
-      {
-        "path": "available-apps.cjs",
-        "sha256": "e5f43b3dac7ef18ab54e6f053fd6275cce4bcd760dba288ee172e5aaa9327f28",
-        "size": 290,
-        "packedSize": 224
-      },
-      {
-        "path": "boot.js",
-        "sha256": "4d950025d88cfece887e97a859d78a37eb507a75db128b828c8192ea0d51b2db",
-        "size": 2339,
-        "packedSize": 927
-      },
-      {
-        "path": "brave.cjs",
-        "sha256": "651a7a8a5af0fbde8ac0901498b1934cde4ed4112273480e20c7f40a1b876090",
-        "size": 1631,
-        "packedSize": 859
-      },
-      {
-        "path": "browser-launch.cjs",
-        "sha256": "853bee2ae66ab218fe45bf5769afd30f276f97844b3aff5b337bd1093a5e61b0",
-        "size": 446,
-        "packedSize": 294
-      },
-      {
-        "path": "browsers.cjs",
-        "sha256": "6d4a5693ae6a6e928df2d7f0e745155e50ad49464ba3241965e8a9a676301020",
-        "size": 3158,
-        "packedSize": 1541
-      },
-      {
-        "path": "bundled-game.cjs",
-        "sha256": "0f78df5cfd829d5c641f6d77bdc43bc6aaf2a49e89d7b4898d3e5038367dbe35",
-        "size": 2770,
-        "packedSize": 1432
-      },
-      {
-        "path": "chatgpt.cjs",
-        "sha256": "0c7d7b1a08aa85dc9933e04e3724d2b40fdf5940cedb012ddbc67abcf3f2503a",
-        "size": 1708,
-        "packedSize": 894
-      },
-      {
-        "path": "controls.cjs",
-        "sha256": "112ba36aedf8b2330076f95c3eb67e4b74aced108277feacbec39a2544908976",
-        "size": 1377,
-        "packedSize": 682
-      },
-      {
-        "path": "custom-library.cjs",
-        "sha256": "7dda62c1d83d5aaad57b37694c92526f5bf52e42077e908a6610cf35fa5cebde",
-        "size": 927,
-        "packedSize": 518
-      },
-      {
-        "path": "desktop-control.cjs",
-        "sha256": "f1242959e8b71023d661c3a1179fec2369d718102564fc333988129e1b299fef",
-        "size": 4723,
-        "packedSize": 1811
-      },
-      {
-        "path": "desktop-shortcut.cjs",
-        "sha256": "760c310c0bdb172e601714a2fa6eb85dc8cd36405fad353abd28f933bf8e5d78",
-        "size": 777,
-        "packedSize": 469
-      },
-      {
-        "path": "DesktopShortcut.ps1",
-        "sha256": "7baa7d965730a1e22b1868517cd4b12d31ef6efe0df7f450be29f3716f2b2418",
-        "size": 1072,
-        "packedSize": 505
-      },
-      {
-        "path": "displays.cjs",
-        "sha256": "98f5b32cd67bbe8871d58fee26fb07c3e63334335d248ddef1438947705daa12",
-        "size": 1206,
-        "packedSize": 596
-      },
-      {
-        "path": "exit.js",
-        "sha256": "0ad2d40c5031a57be57d5f48a8f8e82ff89a05124e17216b85d578e923a5e0fd",
-        "size": 1332,
-        "packedSize": 638
-      },
-      {
-        "path": "explorer.cjs",
-        "sha256": "39a56cbbeed958e385d2bdc57fcebed034da76148f96cfd0b1cf6ae8e302759e",
-        "size": 400,
-        "packedSize": 288
-      },
-      {
-        "path": "FindChatGPT.ps1",
-        "sha256": "62af7401763d234d400d1ce2e5f3dc3475558e701ae04be036b93f6e22b5ebc2",
-        "size": 1292,
-        "packedSize": 584
-      },
-      {
-        "path": "FindNvidiaPanel.ps1",
-        "sha256": "08ea90be2e70e80e3790ee2ec3474eb3c6136036a1e79d350fd4d1fea68d41ef",
-        "size": 908,
-        "packedSize": 499
-      },
-      {
-        "path": "FindWindowsTool.ps1",
-        "sha256": "a47469f853f0e9ef5f5a9d3d4666c5f90cd3f97feb852c5494f36f7034e35efc",
-        "size": 1532,
-        "packedSize": 679
-      },
-      {
-        "path": "frame-generation.cjs",
-        "sha256": "249d4fe996e4d2dd13629f323c5e056569c25a119b202c083ba6a4b02f36e0c3",
-        "size": 2572,
-        "packedSize": 1112
-      },
-      {
-        "path": "frame-generation.js",
-        "sha256": "b79d7415847c9a2250b9cdff3ddbc045d3ad5d12b44ff8a199e32b0252d7a709",
-        "size": 1843,
-        "packedSize": 778
-      },
-      {
-        "path": "game-preview.js",
-        "sha256": "9a926d3e68c298231eb5b2dc55ba2d48f139205fd52fca828bf3c5c7ab06a8c9",
-        "size": 5112,
-        "packedSize": 1903
-      },
-      {
-        "path": "games/spudpilot/assets/blaster.js",
-        "sha256": "18dcc333f8dd12f66b94248bcb453b095cb4d2532f33f0866e4fe8260dbb5034",
-        "size": 83524,
-        "packedSize": 60886
-      },
-      {
-        "path": "games/spudpilot/assets/CREDITS.txt",
-        "sha256": "c2b2e660406e91931af920fdcfd1e57296a17093b49afd7d34bf680c7ad596d0",
-        "size": 371,
-        "packedSize": 277
-      },
-      {
-        "path": "games/spudpilot/assets/earth.js",
-        "sha256": "f9bab4d1d6b28638ddcc6374d4678e9bfe02d7fa48884e657c0ba26f232c6853",
-        "size": 355518,
-        "packedSize": 257744
-      },
-      {
-        "path": "games/spudpilot/cockpit.js",
-        "sha256": "04b06faa0df39c9876a73e2ac898060cdb42d4905f428f71ce60c927f991f799",
-        "size": 7291,
-        "packedSize": 2963
-      },
-      {
-        "path": "games/spudpilot/controller-input.js",
-        "sha256": "cc0c1505ef5c59fb18d441617a389648a84018100b07f5f7a34cbb6a8133f7ae",
-        "size": 2136,
-        "packedSize": 1034
-      },
-      {
-        "path": "games/spudpilot/cover.png",
-        "sha256": "1d43e422bb806d3e7451cf01669e5048748e23f5f97c9b41210dc3884acbd656",
-        "size": 797383,
-        "packedSize": 797646
-      },
-      {
-        "path": "games/spudpilot/flight.js",
-        "sha256": "60232fe3c4dd3c0ac45abb132524767967ffe2690299e53aa2bb0ae42c5ec2c7",
-        "size": 2449,
-        "packedSize": 1135
-      },
-      {
-        "path": "games/spudpilot/game.js",
-        "sha256": "31d0b5b65208ba15b40bf24f789f383cc9ee8e20837e90a37754ac46b2d814af",
-        "size": 49808,
-        "packedSize": 17279
-      },
-      {
-        "path": "games/spudpilot/GUIDE.md",
-        "sha256": "d2b9ba5826ab027eafaaa1a144f7d5610f2e18d7504d2a6bd0914657a4a8a2d6",
-        "size": 1934,
-        "packedSize": 1064
-      },
-      {
-        "path": "games/spudpilot/hangar.js",
-        "sha256": "2e01939a8baae5843238ff088059736ddf5ea78cd8db66bff51c99796b47b1d5",
-        "size": 5943,
-        "packedSize": 2564
-      },
-      {
-        "path": "games/spudpilot/index.html",
-        "sha256": "a2381aff3008ee757bcabe8a0bc5c20f2c3691bb78ae05dff1c8d6fe373200e8",
-        "size": 5380,
-        "packedSize": 2107
-      },
-      {
-        "path": "games/spudpilot/progression.js",
-        "sha256": "34de7fe42f4a84ce7762ff68da022873fa4deb3e160eda4cf213b6eb640cd67d",
-        "size": 1442,
-        "packedSize": 729
-      },
-      {
-        "path": "games/spudpilot/START.cmd",
-        "sha256": "c369a077a253e26e89b85071fb50bb426ab159e49027572d5f1f18497386f266",
-        "size": 37,
-        "packedSize": 57
-      },
-      {
-        "path": "games/spudpilot/style.css",
-        "sha256": "d3ce16fd2bbbfd4c02bad8d131555e8dbda5d825911a337be70aed3c11e87d87",
-        "size": 14193,
-        "packedSize": 3984
-      },
-      {
-        "path": "games/spudpilot/vendor/LICENSE.txt",
-        "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
-        "size": 1081,
-        "packedSize": 666
-      },
-      {
-        "path": "games/spudpilot/vendor/three.min.js",
-        "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
-        "size": 669884,
-        "packedSize": 167238
-      },
-      {
-        "path": "games/spudrun/collision.js",
-        "sha256": "bf004973b8a6edda17f8755e2bcb8786ea02852e5c6feb7c656b8f470547635b",
-        "size": 855,
-        "packedSize": 455
-      },
-      {
-        "path": "games/spudrun/controller-input.js",
-        "sha256": "cc0c1505ef5c59fb18d441617a389648a84018100b07f5f7a34cbb6a8133f7ae",
-        "size": 2136,
-        "packedSize": 1034
-      },
-      {
-        "path": "games/spudrun/cover.png",
-        "sha256": "749b1fe1cf5d76e11fadab3af61bbd57eff863c1f4da8ba7d085dfa4a053063c",
-        "size": 1600822,
-        "packedSize": 1601330
-      },
-      {
-        "path": "games/spudrun/engine-audio.js",
-        "sha256": "4d4561cf8a82bfbd92c2f7631090d3261f2d8c3d676c4f5c68be0ddbe89cca3d",
-        "size": 2056,
-        "packedSize": 1005
-      },
-      {
-        "path": "games/spudrun/engine-samples.js",
-        "sha256": "4321f43aab73dfe5184e910284fab0f5aef671f8fca7870622a6397060810970",
-        "size": 156234,
-        "packedSize": 116227
-      },
-      {
-        "path": "games/spudrun/game.js",
-        "sha256": "5c7380aabdaa44fae94e5aa0cf866d2da5592f3ea768a113f3ab416821df9059",
-        "size": 57182,
-        "packedSize": 19603
-      },
-      {
-        "path": "games/spudrun/hangar.js",
-        "sha256": "d5ee9c15b85b1a3009f62f8a7bc3100a566851745705a1e1ba50eca9be619757",
-        "size": 5680,
-        "packedSize": 2507
-      },
-      {
-        "path": "games/spudrun/impreza.js",
-        "sha256": "57925d6b143eb53d46bf44408b9f87d50875e281538fc56c90f24b348d936991",
-        "size": 5066,
-        "packedSize": 2286
-      },
-      {
-        "path": "games/spudrun/index.html",
-        "sha256": "31a85fb641692128410a07ff8c2484c4c54159e00a8d7070a79845690431c644",
-        "size": 3859,
-        "packedSize": 1592
-      },
-      {
-        "path": "games/spudrun/materials-asphalt.js",
-        "sha256": "f372b424d81700eb65e49e0ae43496078618fd41046a2d3b2ab4cd05a6bfb27c",
-        "size": 13666980,
-        "packedSize": 10277407
-      },
-      {
-        "path": "games/spudrun/materials-grass.js",
-        "sha256": "b6075d53085a859784072c0d1d4d92a0f18f296eb01f38e20a669b89e72d06c9",
-        "size": 17451018,
-        "packedSize": 13079315
-      },
-      {
-        "path": "games/spudrun/progression.js",
-        "sha256": "0c8ab00ef6c9352c27194e2ce1d8f87c12714043b75ba338e88bfcc87496b0ad",
-        "size": 1440,
-        "packedSize": 728
-      },
-      {
-        "path": "games/spudrun/realism.js",
-        "sha256": "92d19226070d941aaa11cee5a6bdb7e070a51aa054f42a2c1174c9aec3374ddc",
-        "size": 2611,
-        "packedSize": 1185
-      },
-      {
-        "path": "games/spudrun/scenery.js",
-        "sha256": "07257086295e6af7389b4e1196f6b9361e5068439034673415f4a2886ddcb613",
-        "size": 13083,
-        "packedSize": 4823
-      },
-      {
-        "path": "games/spudrun/speed-blur.js",
-        "sha256": "ddd08344cc965d80286f85603f0f1b4499fbed3e99c00f0962bed3547d460155",
-        "size": 2604,
-        "packedSize": 1189
-      },
-      {
-        "path": "games/spudrun/style.css",
-        "sha256": "3c7980ae717b2e412502880d996bc66478ed8b0057f999398ffae98453cd5e45",
-        "size": 9363,
-        "packedSize": 2794
-      },
-      {
-        "path": "games/spudrun/TEXTURE-LICENSES.txt",
-        "sha256": "40bc8eb61d8fac0f1752acb7c4fee1000c86fc0bc1034ccb07de9aefd1a90435",
-        "size": 272,
-        "packedSize": 196
-      },
-      {
-        "path": "games/spudrun/vegetation.js",
-        "sha256": "8e709866879bcc6bafc9b1ca9ecd78c007b986dd306db72b20418fa4527ecb8c",
-        "size": 6971,
-        "packedSize": 2897
-      },
-      {
-        "path": "games/spudrun/vendor/three.min.js",
-        "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
-        "size": 669884,
-        "packedSize": 167238
-      },
-      {
-        "path": "hbo-max.png",
-        "sha256": "ff4b31e237011fae24576d39ba286da84f40892b80944df8624850e00bf3e592",
-        "size": 866050,
-        "packedSize": 719414
-      },
-      {
-        "path": "headwear.js",
-        "sha256": "3cd70750c341bed3733c585db4ddafe1ffd87fbd525df18b8efc61225fa8cf77",
-        "size": 1560,
-        "packedSize": 898
-      },
-      {
-        "path": "index.html",
-        "sha256": "436c98f1e7842b91e723c986874d9a72b72f1426bca9b19e1551a1e5bf2e05fd",
-        "size": 21760,
-        "packedSize": 5970
-      },
-      {
-        "path": "installed-apps.cjs",
-        "sha256": "32b92f0f0b5c674d77d85838a94c8da8c31cb81c068e2dc5fb9a13a477e59348",
-        "size": 1670,
-        "packedSize": 770
-      },
-      {
-        "path": "Launch.ps1",
-        "sha256": "01630670dab3bc036085f7f1d00938bc779a0ea8078776490176606b699a93da",
-        "size": 240,
-        "packedSize": 202
-      },
-      {
-        "path": "layout-scale.js",
-        "sha256": "113f4bdad3ea6328cdd8e8958c301cac7996729cb91409773f3d1e183ea0fbad",
-        "size": 603,
-        "packedSize": 291
-      },
-      {
-        "path": "library-scan.cjs",
-        "sha256": "e0a22fca4ba04941732dc14b362ae28c7f3ae2b24da49e515256c8b395db1b3a",
-        "size": 1030,
-        "packedSize": 523
-      },
-      {
-        "path": "license-cache.cjs",
-        "sha256": "7e3d2c1e3ad087296490789bd007999e770016045ae1c668423743a6b997a0ec",
-        "size": 1959,
-        "packedSize": 1032
-      },
-      {
-        "path": "license-config.json",
-        "sha256": "3ee216bbbe32be0821ccd3b9bc9019908b6a4463a9d91b6c6f515f3e82e9afab",
-        "size": 60,
-        "packedSize": 79
-      },
-      {
-        "path": "licensing.cjs",
-        "sha256": "a832139f1ce57ff349a8e0032df525b4cc533565aa805afae5f36f1f226064ec",
-        "size": 5266,
-        "packedSize": 2091
-      },
-      {
-        "path": "mascot.js",
-        "sha256": "680759ccb788d178c9165b8a842c963ce398ad012c32099f887255a661701510",
-        "size": 3745,
-        "packedSize": 1646
-      },
-      {
-        "path": "network.cjs",
-        "sha256": "47ebdb5771946753fbf481fb044e2ca711591b454ff49a27eee33190091abf01",
-        "size": 1342,
-        "packedSize": 671
-      },
-      {
-        "path": "nvidia-apps.cjs",
-        "sha256": "462435ffc308517bd540e7031386d805cd78af18dd4904e6e9404f507f49cfed",
-        "size": 2478,
-        "packedSize": 1172
-      },
-      {
-        "path": "open-windows.cjs",
-        "sha256": "3575fd3af3a4b3e612da01d114a239c4c5137952fe7070bdccde8a831f37c688",
-        "size": 2421,
-        "packedSize": 1094
-      },
-      {
-        "path": "open-windows.js",
-        "sha256": "38f222ebbe30a0f78304a36403932c544f980680107af51d9ea36cd12606f49b",
-        "size": 6290,
-        "packedSize": 2317
-      },
-      {
-        "path": "pick-application.cjs",
-        "sha256": "e2b922a3dd46a482474d798a59044c6bd5efba1c5487c62d17ecd371ac6b6b01",
-        "size": 790,
-        "packedSize": 454
-      },
-      {
-        "path": "power-plan.cjs",
-        "sha256": "36ca83223f83add7d3e3864cc1cd9f303461f12f33c997023fed6237be237bd4",
-        "size": 2047,
-        "packedSize": 1018
-      },
-      {
-        "path": "power.cjs",
-        "sha256": "1d89e287e8d8445f038d8e889cf4fbbb004bf79758a44efbb93b1094c7f629d3",
-        "size": 539,
-        "packedSize": 326
-      },
-      {
-        "path": "PRIVACY.txt",
-        "sha256": "5cdc3705008095668f25192bfe46a925b0c7077be9ad0bb8851e6016b50a2021",
-        "size": 2412,
-        "packedSize": 1157
-      },
-      {
-        "path": "PRODUCT-AND-REQUIREMENTS.md",
-        "sha256": "3eeb5ff9b311bccba7ec5789ab3cc037729d55925224d65aa0a15fca06d8a52b",
-        "size": 3142,
-        "packedSize": 1528
-      },
-      {
-        "path": "RELEASE-NOTES.txt",
-        "sha256": "3694c32e5fe3193a59caedc2121ffb0fafdd7a5b9681f07220760ba901f63642",
-        "size": 113,
-        "packedSize": 116
-      },
-      {
-        "path": "replay-hotkey.cjs",
-        "sha256": "7ec7ea8f721ed7ff9a64eb36031e33d87e6350e067ed4a24d87e66ff0337cc44",
-        "size": 825,
-        "packedSize": 466
-      },
-      {
-        "path": "replay-recorder.cjs",
-        "sha256": "655b82907e7c826357743e8da4f488af63706a742dae06b6aa278299b210ea73",
-        "size": 7654,
-        "packedSize": 2937
-      },
-      {
-        "path": "replay-removal.cjs",
-        "sha256": "8f4b6c71f9486394d18654d2fe6959bf6f57b57e3c5c02bc40371c9c9f9d08cc",
-        "size": 1741,
-        "packedSize": 921
-      },
-      {
-        "path": "replay-stream.cjs",
-        "sha256": "7da75955b115043990dd1f692b4c414674a9421ba538438b2d3fb395149a74a9",
-        "size": 1374,
-        "packedSize": 692
-      },
-      {
-        "path": "resolution.cjs",
-        "sha256": "d527929c5fca2fb1004e1bc9900c038e74c3b14670718434cfadd284646cc655",
-        "size": 2120,
-        "packedSize": 1002
-      },
-      {
-        "path": "runtime/NODE-LICENSE.txt",
-        "sha256": "148eacf7863ef4329224a29398623077200a27194aa075569faf4a0a85566ca5",
-        "size": 157606,
-        "packedSize": 24305
-      },
-      {
-        "path": "runtime/node.exe",
-        "sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237",
-        "size": 92825416,
-        "packedSize": 35569184
-      },
-      {
-        "path": "sensors.cjs",
-        "sha256": "48ca87e23535277e736459597a601aae309b856ca76cc4bca12717649ccfcb28",
-        "size": 1642,
-        "packedSize": 845
-      },
-      {
-        "path": "server.cjs",
-        "sha256": "15de865f37788dfb0888fb2ee8d35de6cd661a6fe9ab821b5bff1994b4dca4b6",
-        "size": 21620,
-        "packedSize": 6293
-      },
-      {
-        "path": "share-recall.cjs",
-        "sha256": "a53bf4acacb0a0a9c7fb7165e729decb2a8cfa817d6cf2e0f351e7ce5fb3bb83",
-        "size": 1214,
-        "packedSize": 530
-      },
-      {
-        "path": "spudpilot-logo.svg",
-        "sha256": "bccd7538306ce93dee1428bb0846390c44c9c3c37bcc2d8d63218a2608d8f138",
-        "size": 3289,
-        "packedSize": 1299
-      },
-      {
-        "path": "SpudPilot.exe",
-        "sha256": "500628538d500c17876965ffbba2d19a9baa8debbf20b8bca750007c401d8090",
-        "size": 77824,
-        "packedSize": 72331
-      },
-      {
-        "path": "SpudPilot.ico",
-        "sha256": "77f95b374796eb1ca0bbb7aabf95d8fe05f611439dcc79ff938731ce7929f47e",
-        "size": 66108,
-        "packedSize": 65751
-      },
-      {
-        "path": "spudrun-game.cjs",
-        "sha256": "728eb5a7a671d238f3542c320ed98cad05fb7a161cb3a3c792cd8500293b8991",
-        "size": 2769,
-        "packedSize": 1431
-      },
-      {
-        "path": "START-HERE.txt",
-        "sha256": "85de5cc0da1048189b330857c9bf75a77533bded05ea50264c065bdab23ead81",
-        "size": 7320,
-        "packedSize": 3427
-      },
-      {
-        "path": "Start-SpudPilot.cmd",
-        "sha256": "8134f1a530ffbeb45c80bee5f24482ee3694b90fb0e0220e43a74909152dcd7a",
-        "size": 42,
-        "packedSize": 62
-      },
-      {
-        "path": "startup.cjs",
-        "sha256": "4eb9c7176fe7287c6c06b5e5d3bbf26bf9d6fda5b9d4cdaec6f3d75fe41d01a9",
-        "size": 1061,
-        "packedSize": 577
-      },
-      {
-        "path": "steam.cjs",
-        "sha256": "f08c75bc55e1b810a2369347f685cb7edcbdf24feff78411abd0e85105d57140",
-        "size": 8828,
-        "packedSize": 3203
-      },
-      {
-        "path": "style.css",
-        "sha256": "49f5c199d56214f2b180a5e1ae54f38341225bf46fa3aa54fdd506175c806c4a",
-        "size": 48850,
-        "packedSize": 11979
-      },
-      {
-        "path": "theme-init.js",
-        "sha256": "e86ce1b2b7eaff06cd130950071347fde3b9897930d8687c5312ce8abf8ab4be",
-        "size": 197,
-        "packedSize": 148
-      },
-      {
-        "path": "THIRD-PARTY-NOTICES.txt",
-        "sha256": "d0184334c9b4a0bc8121bab6fb701f11e25ceebf766039dc1b5317a9ce9e2543",
-        "size": 493,
-        "packedSize": 337
-      },
-      {
-        "path": "tools/AppIcon.exe",
-        "sha256": "4bfe6136d61568df261b579f49142c8cfbe0764327cd64e7a73288e237a2a2b3",
-        "size": 4608,
-        "packedSize": 1789
-      },
-      {
-        "path": "tools/AppLauncher.exe",
-        "sha256": "0f6b35e827d904f58f5e65f8a7d17fbe5fa72fcac0b9ba5ecaaf0d1568d279ef",
-        "size": 17920,
-        "packedSize": 8347
-      },
-      {
-        "path": "tools/BraveBrowserSetup.exe",
-        "sha256": "6f27dffcef13d17f74d8f559ebc6d4303c1dff0512e8ccf75a1f954604fd821a",
-        "size": 1278304,
-        "packedSize": 1181463
-      },
-      {
-        "path": "tools/BrowserLauncher.exe",
-        "sha256": "04b3dcb4c408686780f207e5c0aca968e241e1f2a3050b8987513ad72413dc59",
-        "size": 14336,
-        "packedSize": 7058
-      },
-      {
-        "path": "tools/controller/ControllerBridge-SpudPilot.exe",
-        "sha256": "5ce471e46020edc6f1e5306104dcdf15bad8d8974493b7a2196308e3e8480e13",
-        "size": 31232,
-        "packedSize": 15789
-      },
-      {
-        "path": "tools/controller/KeyboardLayout.dll",
-        "sha256": "e3790b9cfdca32e7b0e6718b89b9f0a5a708fa0ac58a6bebce52fecf9157c292",
-        "size": 6656,
-        "packedSize": 2816
-      },
-      {
-        "path": "tools/controller/README-PS4.txt",
-        "sha256": "3249193a6e218ab8cea982c592ebfe6bce97d975c2eb79709a3236cbef723969",
-        "size": 1718,
-        "packedSize": 979
-      },
-      {
-        "path": "tools/controller/README-SDL.txt",
-        "sha256": "f17d8919136f9627468b4dffbd7bddd188ef2aaa8ed21914d2107d1c759e99d7",
-        "size": 433,
-        "packedSize": 276
-      },
-      {
-        "path": "tools/controller/SDL2-LICENSE.txt",
-        "sha256": "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127",
-        "size": 884,
-        "packedSize": 496
-      },
-      {
-        "path": "tools/controller/SDL2.dll",
-        "sha256": "d6c3e29884d1bf0d35ea10f5e39e4fd4ac1681dc5c7e6eaa792fa78c79c2506b",
-        "size": 1586176,
-        "packedSize": 627413
-      },
-      {
-        "path": "tools/CursorFallback.cs",
-        "sha256": "607e3fb62a56b5855ee31e21c8136315f3c912af34b7f18cb682fd25d31d0531",
-        "size": 3820,
-        "packedSize": 1408
-      },
-      {
-        "path": "tools/CursorFallback.exe",
-        "sha256": "63bb5ae93bf07b74413e0946ab2f1f89855a7d42c073cecf6608f6795c80d8a0",
-        "size": 7168,
-        "packedSize": 3421
-      },
-      {
-        "path": "tools/DisplayWindow.exe",
-        "sha256": "1791acd66432d00e263d9177a06b9e3f16efe46c8492a7094830a3b3c8d528a7",
-        "size": 15872,
-        "packedSize": 7404
-      },
-      {
-        "path": "tools/ExplorerLauncher.exe",
-        "sha256": "1061f548e31548ae48800d845698b33cf0e7aa7bde3e29e8e42b7896d56c2a34",
-        "size": 11776,
-        "packedSize": 5782
-      },
-      {
-        "path": "tools/frame-generation/FlowScale-LICENSE.txt",
-        "sha256": "e63070c01b262ecc514dca2376f6c4ff0513d5fa46b1682c724e04a77f0baaf6",
-        "size": 1100,
-        "packedSize": 674
-      },
-      {
-        "path": "tools/frame-generation/nlohmann-json-LICENSE.txt",
-        "sha256": "86b998c792894ccb911a1cb7994f7a9652894e7a094c0b5e45be2f553f45cf14",
-        "size": 1076,
-        "packedSize": 660
-      },
-      {
-        "path": "tools/frame-generation/README.txt",
-        "sha256": "f6f57434b65366e2cf24854779c45a30dcbfd434198f755b9281daa7f109bda6",
-        "size": 587,
-        "packedSize": 402
-      },
-      {
-        "path": "tools/frame-generation/shaders/framegen/downsample2x.hlsl",
-        "sha256": "89d7b711ed5e504c5b1414f30f67f8e71ea1ff44cb7450fed90f920a25af576d",
-        "size": 890,
-        "packedSize": 435
-      },
-      {
-        "path": "tools/frame-generation/shaders/framegen/flow_coarse.hlsl",
-        "sha256": "9fae128fcb19fba4ae4f659c419f5bc67ec9cdadb07c78d191e60a1af6910f65",
-        "size": 2038,
-        "packedSize": 946
-      },
-      {
-        "path": "tools/frame-generation/shaders/framegen/flow_refine.hlsl",
-        "sha256": "42c3b839004afb7a8dbac794cf92b5df322f5968945dc05fcf6a7d3a3f53af72",
-        "size": 2937,
-        "packedSize": 1133
-      },
-      {
-        "path": "tools/frame-generation/shaders/framegen/rgba_to_y.hlsl",
-        "sha256": "dc90139bacad4e20a7116e164543baba19bc20d013c498e4e54cbb0ccc4ac528",
-        "size": 756,
-        "packedSize": 448
-      },
-      {
-        "path": "tools/frame-generation/shaders/framegen/warp_blend.hlsl",
-        "sha256": "1dbaa98c87c38ea098ec1a9fb4a5543036d137aba43222ecd243b81e1d063306",
-        "size": 3379,
-        "packedSize": 1378
-      },
-      {
-        "path": "tools/frame-generation/shaders/scaling/bilinear.hlsl",
-        "sha256": "aea4bc2c5173df9a6abd1b25dea15ffa5762f9406e9786be75a8344516ed3883",
-        "size": 328,
-        "packedSize": 260
-      },
-      {
-        "path": "tools/frame-generation/shaders/scaling/cas.hlsl",
-        "sha256": "444aab80e5e533f123d17262b302a7fe3131151f6f9c975f9a431efb01af9cef",
-        "size": 1660,
-        "packedSize": 757
-      },
-      {
-        "path": "tools/frame-generation/shaders/scaling/fs1.hlsl",
-        "sha256": "a2d19355abcde3695e4be1f3b363d0fe1be05b3de5d1546d8f4c9993d4c7a15b",
-        "size": 1840,
-        "packedSize": 843
-      },
-      {
-        "path": "tools/frame-generation/shaders/scaling/lanczos3.hlsl",
-        "sha256": "d75a2f8d8ee923ab42bb3310166d643cf8a59dcbf598faaab7791cb7c7fa1ec2",
-        "size": 1518,
-        "packedSize": 739
-      },
-      {
-        "path": "tools/frame-generation/shaders/scaling/nearest.hlsl",
-        "sha256": "9afe4042d744fdb02640882c4744f7f7f68d08e5b4f7bd6dbcc60516090098af",
-        "size": 356,
-        "packedSize": 277
-      },
-      {
-        "path": "tools/frame-generation/shaders/scaling/rcas.hlsl",
-        "sha256": "82ec2e0c2a00453636a1cccc1de8706caa55a690036b5d6077bedbf005b59d50",
-        "size": 2497,
-        "packedSize": 1133
-      },
-      {
-        "path": "tools/frame-generation/shaders/scaling/register_map.hlsli",
-        "sha256": "18c3d0ce2c7d10764f7b818aaba2d52f6d03d1d690172776a84636ba82e19283",
-        "size": 672,
-        "packedSize": 390
-      },
-      {
-        "path": "tools/frame-generation/shaders/scaling/sharp_bilinear.hlsl",
-        "sha256": "1fbf43808eb4c26dbe3fcb758e61f5d7c82bdae0273e10d675cf2ff87bf794a1",
-        "size": 1561,
-        "packedSize": 708
-      },
-      {
-        "path": "tools/frame-generation/shaders/user/user_template.hlsl",
-        "sha256": "cc0e11fb011cefdc071c747a2bea3fdaf99409c823d380d74c25b32f58e3b205",
-        "size": 468,
-        "packedSize": 353
-      },
-      {
-        "path": "tools/frame-generation/SpudPilotFrameGeneration.exe",
-        "sha256": "ad86e5ef526f08c8763f7f2521abd23476cf5a676a90eb83ede1b768e7299303",
-        "size": 439808,
-        "packedSize": 216641
-      },
-      {
-        "path": "tools/NetworkStats.exe",
-        "sha256": "f09b80d59178deae2adff4658f8c4cd94ab0e2f6e3b358686d98d7b92df644f5",
-        "size": 7680,
-        "packedSize": 3470
-      },
-      {
-        "path": "tools/PickApplication.exe",
-        "sha256": "e5afe14d8a68e626b71cf7ee9390a70402a74ce60f94c2f0b05fb03c4c59c7e1",
-        "size": 6656,
-        "packedSize": 3094
-      },
-      {
-        "path": "tools/recorder/avcodec-63.dll",
-        "sha256": "1574351a2a2bf8d97a365a20292cc2e8fd9a951da366f9bed12573ba33b74e25",
-        "size": 91137024,
-        "packedSize": 38800529
-      },
-      {
-        "path": "tools/recorder/avdevice-63.dll",
-        "sha256": "6e326323cebaccf082b86e72478723cfa6eabab719dfb080a6c7db1733ffa9c7",
-        "size": 4948480,
-        "packedSize": 1901061
-      },
-      {
-        "path": "tools/recorder/avfilter-12.dll",
-        "sha256": "fc6ab3d3711e4a1236c1420b2c39c52149b2c57251a875b2ee420a921974a1d5",
-        "size": 31540736,
-        "packedSize": 13429501
-      },
-      {
-        "path": "tools/recorder/avformat-63.dll",
-        "sha256": "e3b1f52b739b762815c40926c7bcf629cf42bdf495bd4c8c3fe0b83c0ea0e63c",
-        "size": 22770176,
-        "packedSize": 10521334
-      },
-      {
-        "path": "tools/recorder/avutil-61.dll",
-        "sha256": "4cdc6e4baa8e979609e4710ad0ff8b594f07f7ba730501d0b5e117bd39ddbe59",
-        "size": 3016704,
-        "packedSize": 1189470
-      },
-      {
-        "path": "tools/recorder/FFMPEG-LICENSE.txt",
-        "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
-        "size": 7651,
-        "packedSize": 2603
-      },
-      {
-        "path": "tools/recorder/ffmpeg.exe",
-        "sha256": "91e7d5b216a896b0aec190a1e1b5f1a46590c6026294f735e0c40a1b82f311c0",
-        "size": 540160,
-        "packedSize": 268459
-      },
-      {
-        "path": "tools/recorder/ffprobe.exe",
-        "sha256": "82abe5025645127c2688bf6cae003bc38c639e62b4f2d4294061843547bbdd67",
-        "size": 229888,
-        "packedSize": 104096
-      },
-      {
-        "path": "tools/recorder/NAUDIO-LICENSE.txt",
-        "sha256": "303e01786b271eb464b3f43d18a375f2f17d37bc708a37c2fdf45b289fb5bfaa",
-        "size": 1059,
-        "packedSize": 633
-      },
-      {
-        "path": "tools/recorder/NAudio.Core.dll",
-        "sha256": "fcf493fc47a2f478a65303886b975fbdbf714cbb1f2d79f7fce97e4bb16b01a8",
-        "size": 187904,
-        "packedSize": 82806
-      },
-      {
-        "path": "tools/recorder/NAudio.Wasapi.dll",
-        "sha256": "618ef0e49d64e7a66dfe64bbf6ae81705b9d9683d8a9f321e5c3024d666bdf82",
-        "size": 179200,
-        "packedSize": 78338
-      },
-      {
-        "path": "tools/recorder/swresample-7.dll",
-        "sha256": "e17f954cb635a7f68349fe316da22604937c288b2271414c33f0bfdac42a9ae9",
-        "size": 734720,
-        "packedSize": 343562
-      },
-      {
-        "path": "tools/recorder/swscale-10.dll",
-        "sha256": "485db242b860767199cb27014ed36bb10bd34dae65996a159e7c4a574e31a9aa",
-        "size": 2332160,
-        "packedSize": 816489
-      },
-      {
-        "path": "tools/recorder/THIRD-PARTY.txt",
-        "sha256": "f6d8f552c22d774e51ed70f2f5c7329b1d68c7b1a3679d3f41e82893215ff2dd",
-        "size": 232,
-        "packedSize": 184
-      },
-      {
-        "path": "tools/recorder/WindowReplay.cs",
-        "sha256": "eff565a21a5fc09dea0f07d40f4e02d726a5c8530d9e323ab4236e0eadf0665e",
-        "size": 8845,
-        "packedSize": 3462
-      },
-      {
-        "path": "tools/recorder/WindowReplay.exe",
-        "sha256": "06530af0ed467f03e4aa87fb0459fdaa5c5964781685f23d356291ce2a9299cd",
-        "size": 20480,
-        "packedSize": 9663
-      },
-      {
-        "path": "tools/ReplayHotkey.cs",
-        "sha256": "e0e9e5eef3846d31710181b108e5497c739879c767afca9c75391169352c6372",
-        "size": 1463,
-        "packedSize": 786
-      },
-      {
-        "path": "tools/ReplayHotkey.exe",
-        "sha256": "83e4c56882f48a6b2fcd079f96644d04fd1f2c322663884164e62db828f6ddbf",
-        "size": 5632,
-        "packedSize": 2430
-      },
-      {
-        "path": "tools/ReplayNotice.cs",
-        "sha256": "695d07b74d6e99618d2ddf437c21aa4ab4fb366d7f32467399e4196c958440d1",
-        "size": 1109,
-        "packedSize": 671
-      },
-      {
-        "path": "tools/ReplayNotice.exe",
-        "sha256": "a32164c47ac1e6fbc3bbb68128c80cda7eef4252c2ac83b129444425365befc5",
-        "size": 5632,
-        "packedSize": 2581
-      },
-      {
-        "path": "tools/Resolution.exe",
-        "sha256": "55c1f60ed4d81746ab055a8c7288384d9c4488d32630eff62a8082e2168bdf26",
-        "size": 11776,
-        "packedSize": 5497
-      },
-      {
-        "path": "tools/SettingsLauncher.exe",
-        "sha256": "959fee2f62ecf5f89fd4a1d2262aa0d905e66b45a480eb0f236d970e382bc0f4",
-        "size": 13312,
-        "packedSize": 6468
-      },
-      {
-        "path": "tools/SpudPilotForeground.cs",
-        "sha256": "874e839701ff4bea8ecec770cb18901a5d73201a13563f089d0a99d68c4b7b25",
-        "size": 1214,
-        "packedSize": 596
-      },
-      {
-        "path": "tools/SpudPilotForeground.exe",
-        "sha256": "72988621c3dfe31ac63ed0e597d3ba651580651548fb7b60e5beaa33dcecf911",
-        "size": 4608,
-        "packedSize": 1946
-      },
-      {
-        "path": "tools/SpudPilotRecall.cs",
-        "sha256": "d35f1c8d8d86b3c45884ab30c4152b903305aa7f2d2d51fe9268fd7efafaaacd",
-        "size": 5443,
-        "packedSize": 1679
-      },
-      {
-        "path": "tools/SpudPilotRecall.exe",
-        "sha256": "6cf300b119cd99f607cc5a1c688bd6f6195fd8bafc77f4fd57b4b5ba221bc9b2",
-        "size": 8192,
-        "packedSize": 3656
-      },
-      {
-        "path": "tools/StoreAppLauncher.exe",
-        "sha256": "d85ef63f263896c9b41001022b739a8589b7379d9ddbdfd1c8dc4d065f0fa529",
-        "size": 11264,
-        "packedSize": 5816
-      },
-      {
-        "path": "tools/TaskbarIcon.exe",
-        "sha256": "fef1fe0c365b59e8f4b6076c7e42842a3e91b452d7b31fbf6e0d8ad4b1db4dab",
-        "size": 8704,
-        "packedSize": 4276
-      },
-      {
-        "path": "tools/VideoLauncher.cs",
-        "sha256": "1688dd5d87ad4796c74fc118865e84d4eec966aa73bb7c309d0a13c45e4835b2",
-        "size": 6748,
-        "packedSize": 2265
-      },
-      {
-        "path": "tools/VideoLauncher.exe",
-        "sha256": "ced11913197934ea9d5f1c7c2c9ab32faa85937eb80a8408abbf580561f63141",
-        "size": 10240,
-        "packedSize": 4871
-      },
-      {
-        "path": "tools/WindowCards.cs",
-        "sha256": "1f07a86a53a4c4f7e129298c72fa55968444e17069996c81d22ffa03f6f881b0",
-        "size": 7292,
-        "packedSize": 2455
-      },
-      {
-        "path": "tools/WindowCards.exe",
-        "sha256": "2b3f5e045040f0f4d3f86995db9dcad375ff26752f9c7a49b712ab07f56866f1",
-        "size": 13824,
-        "packedSize": 6567
-      },
-      {
-        "path": "tools/xbox/SDL2-LICENSE.txt",
-        "sha256": "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127",
-        "size": 884,
-        "packedSize": 496
-      },
-      {
-        "path": "tools/xbox/SDL2.dll",
-        "sha256": "d6c3e29884d1bf0d35ea10f5e39e4fd4ac1681dc5c7e6eaa792fa78c79c2506b",
-        "size": 1586176,
-        "packedSize": 627413
-      },
-      {
-        "path": "tools/xbox/SOURCES.txt",
-        "sha256": "941d2fdad83dd3da7c02fad8949098e0723245ae8942ac4afe2856230666956a",
-        "size": 422,
-        "packedSize": 314
-      },
-      {
-        "path": "tools/xbox/ViGEmClient-LICENSE.txt",
-        "sha256": "445b3bccd103d39cab7e9b276dd966d60269cf5c44b4b8a118e48bc4c7c4f0db",
-        "size": 1084,
-        "packedSize": 673
-      },
-      {
-        "path": "tools/xbox/ViGEmClient.dll",
-        "sha256": "5fd323a2ddb39e2966d55eb595b782ba1a5e71b01db07b3a780d9b242fe6dace",
-        "size": 141312,
-        "packedSize": 71053
-      },
-      {
-        "path": "tools/xbox/XboxBridge.cs",
-        "sha256": "750ff635a67215fc60b5bdde2970b57f9dd2734ef760e9ccb68e074798d9992d",
-        "size": 8252,
-        "packedSize": 2304
-      },
-      {
-        "path": "tools/xbox/XboxBridge.exe",
-        "sha256": "e133b18160754037c9e8fe2700c3d60952a9ef771e2c9f66d73b5ffb31a8406b",
-        "size": 12800,
-        "packedSize": 6026
-      },
-      {
-        "path": "trigger-mouse.cjs",
-        "sha256": "11ef111c096385161d39f650352f1ed5d6d70d7eda22521277011aa50cfbce2e",
-        "size": 558,
-        "packedSize": 362
-      },
-      {
-        "path": "update-files.cjs",
-        "sha256": "b8dfe23bca4cc672b796f474ca9c4595fddec6130c54d2b4b9205440913420cf",
-        "size": 3513,
-        "packedSize": 1507
-      },
-      {
-        "path": "update-link.cjs",
-        "sha256": "b9d461f0ff67510b6f169bba33563e6f668a4e030c4fa4d60a9a4ba680ab295f",
-        "size": 915,
-        "packedSize": 594
-      },
-      {
-        "path": "update-protocol.cjs",
-        "sha256": "885d30e87ecad4fc9eacf7ed3278b7348d4038a09fa40d6a27cdd69cff857d3f",
-        "size": 896,
-        "packedSize": 550
-      },
-      {
-        "path": "updates-config.json",
-        "sha256": "b8997ddea1172bebeeb2477fbbf62b5e31a3adf37d1039177cf079ebf56b39a3",
-        "size": 109,
-        "packedSize": 104
-      },
-      {
-        "path": "updates.cjs",
-        "sha256": "d6d2e4414729a678de908cebd592138d8ab05ebd2ad720c11911e6de086de595",
-        "size": 7598,
-        "packedSize": 2936
-      },
-      {
-        "path": "version.json",
-        "sha256": "8b5ea38accc9120497132e178172becea44193bdad0ac02615703998fdcefe7f",
-        "size": 163,
-        "packedSize": 138
-      },
-      {
-        "path": "video-captures.cjs",
-        "sha256": "14efa013b7ebd76f99bb826587d077aca2e50e977867a44249af4339f4f2541b",
-        "size": 3177,
-        "packedSize": 1562
-      },
-      {
-        "path": "VIDEO-CAPTURES.txt",
-        "sha256": "766be3fb4e7d7b388c1a9472aef994b418183c47b2254bf863855eedcac5f89a",
-        "size": 2017,
-        "packedSize": 1031
-      },
-      {
-        "path": "whatsapp.cjs",
-        "sha256": "0bfe4d577dc1079ec1fc70ab4d2edf78bb29f8200d24e5226b734a45aa92bbf0",
-        "size": 2346,
-        "packedSize": 1148
-      },
-      {
-        "path": "windows-tools.cjs",
-        "sha256": "d8ad17e4f63cfb566b567d2b910e31541345a02b511003ec6d7ac4e92f799c99",
-        "size": 2218,
-        "packedSize": 1030
-      },
-      {
-        "path": "WindowsStartup.ps1",
-        "sha256": "e539c3f8d55b4c23584b5ec9b2b5398d5ff92a54fbf6ff62108f61e9ab995972",
-        "size": 5582,
-        "packedSize": 1866
-      },
-      {
-        "path": "xbox-controller.cjs",
-        "sha256": "b98c1d010f4bc25be65e5446ccdbade5bd7299fe1cccd9e8d89ab6fa99258b88",
-        "size": 2776,
-        "packedSize": 1146
-      },
-      {
-        "path": "SHA256SUMS.json",
-        "sha256": "c06253ae71e81ba2749bb2dffcf7ae6aab0691ddad4c93713c1a680e14944d38",
-        "size": 18831,
-        "packedSize": 8863
-      }
-    ]
-  }
+    "release":  {
+                    "product":  "SpudPilot",
+                    "version":  "1.2.175",
+                    "size":  131906507,
+                    "sha256":  "5d7ab25ccb7a4a089ad69585690c0a903fc8af9deb136897685c5c1573381d6b",
+                    "notes":  "SpudPilot 1.2.175 makes controller scrolling repeat at a steady cadence with smaller wheel steps.",
+                    "files":  [
+                                  {
+                                      "path":  "activation-store.cjs",
+                                      "sha256":  "66e3d145cfeb216a4b43a6c13dee25dee66c4dcc8dd26bf0c3b37823a65f1d88",
+                                      "size":  658,
+                                      "packedSize":  412
+                                  },
+                                  {
+                                      "path":  "app.js",
+                                      "sha256":  "997faa96b30a238fffb7fb55d15d0026751ac1a18814e663b991a90dfff01c10",
+                                      "size":  56415,
+                                      "packedSize":  15693
+                                  },
+                                  {
+                                      "path":  "app-catalog.cjs",
+                                      "sha256":  "7ab4b719e2197e9b0fe2cffbb3a18199c0fc8b5b04d266e12b172dee901f3e9f",
+                                      "size":  925,
+                                      "packedSize":  498
+                                  },
+                                  {
+                                      "path":  "appearance.cjs",
+                                      "sha256":  "fffb2937a7470342a9a9b5b09d0b99cac97f6cc4929297a55c6a55c7c7cefdb0",
+                                      "size":  608,
+                                      "packedSize":  406
+                                  },
+                                  {
+                                      "path":  "app-launch.cjs",
+                                      "sha256":  "d66061eafed501eda06c961d8064d24ac2212bce7c33451175957588a032717a",
+                                      "size":  1223,
+                                      "packedSize":  650
+                                  },
+                                  {
+                                      "path":  "Apply-Update.ps1",
+                                      "sha256":  "5ba6da9eb14520566e1c50a34e37dd8309ce90f21e1f11672d7dcc9221ee0847",
+                                      "size":  9798,
+                                      "packedSize":  3260
+                                  },
+                                  {
+                                      "path":  "artwork.cjs",
+                                      "sha256":  "4444eec92fbf735c6fedbd2d5001c1542021aefa45cdb71495a59ebcdd94f738",
+                                      "size":  5189,
+                                      "packedSize":  1918
+                                  },
+                                  {
+                                      "path":  "artwork-cache.cjs",
+                                      "sha256":  "0cb4ebafc0fb30407002c7a49e06223ea84b530dbf429cef6b4881bc6e5279ff",
+                                      "size":  1878,
+                                      "packedSize":  911
+                                  },
+                                  {
+                                      "path":  "available-apps.cjs",
+                                      "sha256":  "f8be2dfe2d2c40e1ee7b993fdeda0ec6ee8293d01be9fd3f453abd4bba3cf157",
+                                      "size":  301,
+                                      "packedSize":  230
+                                  },
+                                  {
+                                      "path":  "boot.js",
+                                      "sha256":  "4d950025d88cfece887e97a859d78a37eb507a75db128b828c8192ea0d51b2db",
+                                      "size":  2339,
+                                      "packedSize":  927
+                                  },
+                                  {
+                                      "path":  "brave.cjs",
+                                      "sha256":  "651a7a8a5af0fbde8ac0901498b1934cde4ed4112273480e20c7f40a1b876090",
+                                      "size":  1631,
+                                      "packedSize":  861
+                                  },
+                                  {
+                                      "path":  "browser-launch.cjs",
+                                      "sha256":  "853bee2ae66ab218fe45bf5769afd30f276f97844b3aff5b337bd1093a5e61b0",
+                                      "size":  446,
+                                      "packedSize":  294
+                                  },
+                                  {
+                                      "path":  "browsers.cjs",
+                                      "sha256":  "c72065a2af086f8988b2b30ccd128aaab8d4ee611882ffb851ee94e2a9f17d0c",
+                                      "size":  3168,
+                                      "packedSize":  1538
+                                  },
+                                  {
+                                      "path":  "bundled-game.cjs",
+                                      "sha256":  "0f78df5cfd829d5c641f6d77bdc43bc6aaf2a49e89d7b4898d3e5038367dbe35",
+                                      "size":  2770,
+                                      "packedSize":  1429
+                                  },
+                                  {
+                                      "path":  "chatgpt.cjs",
+                                      "sha256":  "0c7d7b1a08aa85dc9933e04e3724d2b40fdf5940cedb012ddbc67abcf3f2503a",
+                                      "size":  1708,
+                                      "packedSize":  885
+                                  },
+                                  {
+                                      "path":  "ControllerBridge-SpudPilot-gated.exe",
+                                      "sha256":  "c899c185d9ba6753b478081580049f57f1ae3ffbbb0519873ca7678c08d5aa24",
+                                      "size":  31232,
+                                      "packedSize":  15474
+                                  },
+                                  {
+                                      "path":  "controller-scroll.cjs",
+                                      "sha256":  "ef540c0b5a765ebc16dbd5f5d5be57516964151968badfc319a4f25853c6af8b",
+                                      "size":  1456,
+                                      "packedSize":  688
+                                  },
+                                  {
+                                      "path":  "controller-scroll.ps1",
+                                      "sha256":  "347b174f2b93695957705b22b18b4a9168b3480cc7d677063e2af94f560d1566",
+                                      "size":  2215,
+                                      "packedSize":  955
+                                  },
+                                  {
+                                      "path":  "controls.cjs",
+                                      "sha256":  "112ba36aedf8b2330076f95c3eb67e4b74aced108277feacbec39a2544908976",
+                                      "size":  1377,
+                                      "packedSize":  681
+                                  },
+                                  {
+                                      "path":  "custom-library.cjs",
+                                      "sha256":  "075358c8eec9c8ce68049577e62c0d8238fa771b09bd717eccb46bc11c781ac4",
+                                      "size":  969,
+                                      "packedSize":  535
+                                  },
+                                  {
+                                      "path":  "desktop-control.cjs",
+                                      "sha256":  "978671c7b70e23d37703a023ea2896a64e369ed2c7f3f536cf0874d04f19ac01",
+                                      "size":  4942,
+                                      "packedSize":  1868
+                                  },
+                                  {
+                                      "path":  "desktop-shortcut.cjs",
+                                      "sha256":  "760c310c0bdb172e601714a2fa6eb85dc8cd36405fad353abd28f933bf8e5d78",
+                                      "size":  777,
+                                      "packedSize":  467
+                                  },
+                                  {
+                                      "path":  "DesktopShortcut.ps1",
+                                      "sha256":  "7baa7d965730a1e22b1868517cd4b12d31ef6efe0df7f450be29f3716f2b2418",
+                                      "size":  1072,
+                                      "packedSize":  510
+                                  },
+                                  {
+                                      "path":  "displays.cjs",
+                                      "sha256":  "98f5b32cd67bbe8871d58fee26fb07c3e63334335d248ddef1438947705daa12",
+                                      "size":  1206,
+                                      "packedSize":  595
+                                  },
+                                  {
+                                      "path":  "exit.js",
+                                      "sha256":  "0ad2d40c5031a57be57d5f48a8f8e82ff89a05124e17216b85d578e923a5e0fd",
+                                      "size":  1332,
+                                      "packedSize":  636
+                                  },
+                                  {
+                                      "path":  "explorer.cjs",
+                                      "sha256":  "39a56cbbeed958e385d2bdc57fcebed034da76148f96cfd0b1cf6ae8e302759e",
+                                      "size":  400,
+                                      "packedSize":  291
+                                  },
+                                  {
+                                      "path":  "FindChatGPT.ps1",
+                                      "sha256":  "62af7401763d234d400d1ce2e5f3dc3475558e701ae04be036b93f6e22b5ebc2",
+                                      "size":  1292,
+                                      "packedSize":  584
+                                  },
+                                  {
+                                      "path":  "FindNvidiaPanel.ps1",
+                                      "sha256":  "08ea90be2e70e80e3790ee2ec3474eb3c6136036a1e79d350fd4d1fea68d41ef",
+                                      "size":  908,
+                                      "packedSize":  497
+                                  },
+                                  {
+                                      "path":  "FindWindowsTool.ps1",
+                                      "sha256":  "a47469f853f0e9ef5f5a9d3d4666c5f90cd3f97feb852c5494f36f7034e35efc",
+                                      "size":  1532,
+                                      "packedSize":  680
+                                  },
+                                  {
+                                      "path":  "game-preview.js",
+                                      "sha256":  "9a926d3e68c298231eb5b2dc55ba2d48f139205fd52fca828bf3c5c7ab06a8c9",
+                                      "size":  5112,
+                                      "packedSize":  1905
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/assets/blaster.js",
+                                      "sha256":  "18dcc333f8dd12f66b94248bcb453b095cb4d2532f33f0866e4fe8260dbb5034",
+                                      "size":  83524,
+                                      "packedSize":  61643
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/assets/CREDITS.txt",
+                                      "sha256":  "c2b2e660406e91931af920fdcfd1e57296a17093b49afd7d34bf680c7ad596d0",
+                                      "size":  371,
+                                      "packedSize":  276
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/assets/earth.js",
+                                      "sha256":  "f9bab4d1d6b28638ddcc6374d4678e9bfe02d7fa48884e657c0ba26f232c6853",
+                                      "size":  355518,
+                                      "packedSize":  259429
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/cockpit.js",
+                                      "sha256":  "04b06faa0df39c9876a73e2ac898060cdb42d4905f428f71ce60c927f991f799",
+                                      "size":  7291,
+                                      "packedSize":  2950
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/controller-input.js",
+                                      "sha256":  "cc0c1505ef5c59fb18d441617a389648a84018100b07f5f7a34cbb6a8133f7ae",
+                                      "size":  2136,
+                                      "packedSize":  1039
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/cover.png",
+                                      "sha256":  "1d43e422bb806d3e7451cf01669e5048748e23f5f97c9b41210dc3884acbd656",
+                                      "size":  797383,
+                                      "packedSize":  797646
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/flight.js",
+                                      "sha256":  "60232fe3c4dd3c0ac45abb132524767967ffe2690299e53aa2bb0ae42c5ec2c7",
+                                      "size":  2449,
+                                      "packedSize":  1131
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/game.js",
+                                      "sha256":  "31d0b5b65208ba15b40bf24f789f383cc9ee8e20837e90a37754ac46b2d814af",
+                                      "size":  49808,
+                                      "packedSize":  17204
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/GUIDE.md",
+                                      "sha256":  "d2b9ba5826ab027eafaaa1a144f7d5610f2e18d7504d2a6bd0914657a4a8a2d6",
+                                      "size":  1934,
+                                      "packedSize":  1067
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/hangar.js",
+                                      "sha256":  "2e01939a8baae5843238ff088059736ddf5ea78cd8db66bff51c99796b47b1d5",
+                                      "size":  5943,
+                                      "packedSize":  2549
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/index.html",
+                                      "sha256":  "a2381aff3008ee757bcabe8a0bc5c20f2c3691bb78ae05dff1c8d6fe373200e8",
+                                      "size":  5380,
+                                      "packedSize":  2114
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/progression.js",
+                                      "sha256":  "34de7fe42f4a84ce7762ff68da022873fa4deb3e160eda4cf213b6eb640cd67d",
+                                      "size":  1442,
+                                      "packedSize":  724
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/START.cmd",
+                                      "sha256":  "c369a077a253e26e89b85071fb50bb426ab159e49027572d5f1f18497386f266",
+                                      "size":  37,
+                                      "packedSize":  57
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/style.css",
+                                      "sha256":  "d3ce16fd2bbbfd4c02bad8d131555e8dbda5d825911a337be70aed3c11e87d87",
+                                      "size":  14193,
+                                      "packedSize":  4005
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/vendor/LICENSE.txt",
+                                      "sha256":  "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
+                                      "size":  1081,
+                                      "packedSize":  661
+                                  },
+                                  {
+                                      "path":  "games/spudpilot/vendor/three.min.js",
+                                      "sha256":  "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
+                                      "size":  669884,
+                                      "packedSize":  167128
+                                  },
+                                  {
+                                      "path":  "games/spudrun/collision.js",
+                                      "sha256":  "bf004973b8a6edda17f8755e2bcb8786ea02852e5c6feb7c656b8f470547635b",
+                                      "size":  855,
+                                      "packedSize":  454
+                                  },
+                                  {
+                                      "path":  "games/spudrun/controller-input.js",
+                                      "sha256":  "cc0c1505ef5c59fb18d441617a389648a84018100b07f5f7a34cbb6a8133f7ae",
+                                      "size":  2136,
+                                      "packedSize":  1039
+                                  },
+                                  {
+                                      "path":  "games/spudrun/cover.png",
+                                      "sha256":  "749b1fe1cf5d76e11fadab3af61bbd57eff863c1f4da8ba7d085dfa4a053063c",
+                                      "size":  1600822,
+                                      "packedSize":  1601330
+                                  },
+                                  {
+                                      "path":  "games/spudrun/engine-audio.js",
+                                      "sha256":  "4d4561cf8a82bfbd92c2f7631090d3261f2d8c3d676c4f5c68be0ddbe89cca3d",
+                                      "size":  2056,
+                                      "packedSize":  1009
+                                  },
+                                  {
+                                      "path":  "games/spudrun/engine-samples.js",
+                                      "sha256":  "4321f43aab73dfe5184e910284fab0f5aef671f8fca7870622a6397060810970",
+                                      "size":  156234,
+                                      "packedSize":  117126
+                                  },
+                                  {
+                                      "path":  "games/spudrun/game.js",
+                                      "sha256":  "5c7380aabdaa44fae94e5aa0cf866d2da5592f3ea768a113f3ab416821df9059",
+                                      "size":  57182,
+                                      "packedSize":  19488
+                                  },
+                                  {
+                                      "path":  "games/spudrun/hangar.js",
+                                      "sha256":  "d5ee9c15b85b1a3009f62f8a7bc3100a566851745705a1e1ba50eca9be619757",
+                                      "size":  5680,
+                                      "packedSize":  2491
+                                  },
+                                  {
+                                      "path":  "games/spudrun/impreza.js",
+                                      "sha256":  "57925d6b143eb53d46bf44408b9f87d50875e281538fc56c90f24b348d936991",
+                                      "size":  5066,
+                                      "packedSize":  2273
+                                  },
+                                  {
+                                      "path":  "games/spudrun/index.html",
+                                      "sha256":  "31a85fb641692128410a07ff8c2484c4c54159e00a8d7070a79845690431c644",
+                                      "size":  3859,
+                                      "packedSize":  1603
+                                  },
+                                  {
+                                      "path":  "games/spudrun/materials-asphalt.js",
+                                      "sha256":  "f372b424d81700eb65e49e0ae43496078618fd41046a2d3b2ab4cd05a6bfb27c",
+                                      "size":  13666980,
+                                      "packedSize":  10342104
+                                  },
+                                  {
+                                      "path":  "games/spudrun/materials-grass.js",
+                                      "sha256":  "b6075d53085a859784072c0d1d4d92a0f18f296eb01f38e20a669b89e72d06c9",
+                                      "size":  17451018,
+                                      "packedSize":  13163953
+                                  },
+                                  {
+                                      "path":  "games/spudrun/progression.js",
+                                      "sha256":  "0c8ab00ef6c9352c27194e2ce1d8f87c12714043b75ba338e88bfcc87496b0ad",
+                                      "size":  1440,
+                                      "packedSize":  722
+                                  },
+                                  {
+                                      "path":  "games/spudrun/realism.js",
+                                      "sha256":  "92d19226070d941aaa11cee5a6bdb7e070a51aa054f42a2c1174c9aec3374ddc",
+                                      "size":  2611,
+                                      "packedSize":  1184
+                                  },
+                                  {
+                                      "path":  "games/spudrun/scenery.js",
+                                      "sha256":  "07257086295e6af7389b4e1196f6b9361e5068439034673415f4a2886ddcb613",
+                                      "size":  13083,
+                                      "packedSize":  4802
+                                  },
+                                  {
+                                      "path":  "games/spudrun/speed-blur.js",
+                                      "sha256":  "ddd08344cc965d80286f85603f0f1b4499fbed3e99c00f0962bed3547d460155",
+                                      "size":  2604,
+                                      "packedSize":  1184
+                                  },
+                                  {
+                                      "path":  "games/spudrun/style.css",
+                                      "sha256":  "3c7980ae717b2e412502880d996bc66478ed8b0057f999398ffae98453cd5e45",
+                                      "size":  9363,
+                                      "packedSize":  2787
+                                  },
+                                  {
+                                      "path":  "games/spudrun/TEXTURE-LICENSES.txt",
+                                      "sha256":  "40bc8eb61d8fac0f1752acb7c4fee1000c86fc0bc1034ccb07de9aefd1a90435",
+                                      "size":  272,
+                                      "packedSize":  196
+                                  },
+                                  {
+                                      "path":  "games/spudrun/vegetation.js",
+                                      "sha256":  "8e709866879bcc6bafc9b1ca9ecd78c007b986dd306db72b20418fa4527ecb8c",
+                                      "size":  6971,
+                                      "packedSize":  2888
+                                  },
+                                  {
+                                      "path":  "games/spudrun/vendor/three.min.js",
+                                      "sha256":  "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
+                                      "size":  669884,
+                                      "packedSize":  167128
+                                  },
+                                  {
+                                      "path":  "hbo-max.png",
+                                      "sha256":  "ff4b31e237011fae24576d39ba286da84f40892b80944df8624850e00bf3e592",
+                                      "size":  866050,
+                                      "packedSize":  713302
+                                  },
+                                  {
+                                      "path":  "headwear.js",
+                                      "sha256":  "3cd70750c341bed3733c585db4ddafe1ffd87fbd525df18b8efc61225fa8cf77",
+                                      "size":  1560,
+                                      "packedSize":  885
+                                  },
+                                  {
+                                      "path":  "index.html",
+                                      "sha256":  "0b0a38f9eba81b03716a1e5549fbfe9bc6dd2a9e251347985449a2705c6d6e01",
+                                      "size":  23096,
+                                      "packedSize":  6284
+                                  },
+                                  {
+                                      "path":  "installed-apps.cjs",
+                                      "sha256":  "32b92f0f0b5c674d77d85838a94c8da8c31cb81c068e2dc5fb9a13a477e59348",
+                                      "size":  1670,
+                                      "packedSize":  763
+                                  },
+                                  {
+                                      "path":  "KeyboardLayout.dll",
+                                      "sha256":  "e3790b9cfdca32e7b0e6718b89b9f0a5a708fa0ac58a6bebce52fecf9157c292",
+                                      "size":  6656,
+                                      "packedSize":  2793
+                                  },
+                                  {
+                                      "path":  "Launch.ps1",
+                                      "sha256":  "01630670dab3bc036085f7f1d00938bc779a0ea8078776490176606b699a93da",
+                                      "size":  240,
+                                      "packedSize":  203
+                                  },
+                                  {
+                                      "path":  "layout-scale.js",
+                                      "sha256":  "113f4bdad3ea6328cdd8e8958c301cac7996729cb91409773f3d1e183ea0fbad",
+                                      "size":  603,
+                                      "packedSize":  288
+                                  },
+                                  {
+                                      "path":  "library-scan.cjs",
+                                      "sha256":  "e0a22fca4ba04941732dc14b362ae28c7f3ae2b24da49e515256c8b395db1b3a",
+                                      "size":  1030,
+                                      "packedSize":  521
+                                  },
+                                  {
+                                      "path":  "license-cache.cjs",
+                                      "sha256":  "7e3d2c1e3ad087296490789bd007999e770016045ae1c668423743a6b997a0ec",
+                                      "size":  1959,
+                                      "packedSize":  1027
+                                  },
+                                  {
+                                      "path":  "license-config.json",
+                                      "sha256":  "3ee216bbbe32be0821ccd3b9bc9019908b6a4463a9d91b6c6f515f3e82e9afab",
+                                      "size":  60,
+                                      "packedSize":  79
+                                  },
+                                  {
+                                      "path":  "licensing.cjs",
+                                      "sha256":  "a832139f1ce57ff349a8e0032df525b4cc533565aa805afae5f36f1f226064ec",
+                                      "size":  5266,
+                                      "packedSize":  2093
+                                  },
+                                  {
+                                      "path":  "mascot.js",
+                                      "sha256":  "680759ccb788d178c9165b8a842c963ce398ad012c32099f887255a661701510",
+                                      "size":  3745,
+                                      "packedSize":  1621
+                                  },
+                                  {
+                                      "path":  "network.cjs",
+                                      "sha256":  "47ebdb5771946753fbf481fb044e2ca711591b454ff49a27eee33190091abf01",
+                                      "size":  1342,
+                                      "packedSize":  668
+                                  },
+                                  {
+                                      "path":  "nvidia-apps.cjs",
+                                      "sha256":  "462435ffc308517bd540e7031386d805cd78af18dd4904e6e9404f507f49cfed",
+                                      "size":  2478,
+                                      "packedSize":  1170
+                                  },
+                                  {
+                                      "path":  "open-windows.cjs",
+                                      "sha256":  "4245390a4bbbdecfe0b7fa55294365a9411f8e175c1657daf8a5f77b7af26eb7",
+                                      "size":  2635,
+                                      "packedSize":  1163
+                                  },
+                                  {
+                                      "path":  "open-windows.js",
+                                      "sha256":  "38f222ebbe30a0f78304a36403932c544f980680107af51d9ea36cd12606f49b",
+                                      "size":  6290,
+                                      "packedSize":  2317
+                                  },
+                                  {
+                                      "path":  "pick-application.cjs",
+                                      "sha256":  "cddcabd48ea3f13e3bfcdbf517da9a29d3d2bb00f86674a91596c9cac8552b70",
+                                      "size":  1035,
+                                      "packedSize":  533
+                                  },
+                                  {
+                                      "path":  "power.cjs",
+                                      "sha256":  "1d89e287e8d8445f038d8e889cf4fbbb004bf79758a44efbb93b1094c7f629d3",
+                                      "size":  539,
+                                      "packedSize":  324
+                                  },
+                                  {
+                                      "path":  "power-plan.cjs",
+                                      "sha256":  "36ca83223f83add7d3e3864cc1cd9f303461f12f33c997023fed6237be237bd4",
+                                      "size":  2047,
+                                      "packedSize":  1020
+                                  },
+                                  {
+                                      "path":  "PRIVACY.txt",
+                                      "sha256":  "5cdc3705008095668f25192bfe46a925b0c7077be9ad0bb8851e6016b50a2021",
+                                      "size":  2412,
+                                      "packedSize":  1176
+                                  },
+                                  {
+                                      "path":  "PRODUCT-AND-REQUIREMENTS.md",
+                                      "sha256":  "3eeb5ff9b311bccba7ec5789ab3cc037729d55925224d65aa0a15fca06d8a52b",
+                                      "size":  3142,
+                                      "packedSize":  1548
+                                  },
+                                  {
+                                      "path":  "RELEASE-NOTES.txt",
+                                      "sha256":  "4fc8e2a93db2f81dbf121593c6bfd5aef4117d924ebf52b4b3a71e0566ed361b",
+                                      "size":  221,
+                                      "packedSize":  185
+                                  },
+                                  {
+                                      "path":  "replay-hotkey.cjs",
+                                      "sha256":  "7ec7ea8f721ed7ff9a64eb36031e33d87e6350e067ed4a24d87e66ff0337cc44",
+                                      "size":  825,
+                                      "packedSize":  464
+                                  },
+                                  {
+                                      "path":  "replay-recorder.cjs",
+                                      "sha256":  "655b82907e7c826357743e8da4f488af63706a742dae06b6aa278299b210ea73",
+                                      "size":  7654,
+                                      "packedSize":  2934
+                                  },
+                                  {
+                                      "path":  "replay-removal.cjs",
+                                      "sha256":  "8f4b6c71f9486394d18654d2fe6959bf6f57b57e3c5c02bc40371c9c9f9d08cc",
+                                      "size":  1741,
+                                      "packedSize":  916
+                                  },
+                                  {
+                                      "path":  "replay-stream.cjs",
+                                      "sha256":  "7da75955b115043990dd1f692b4c414674a9421ba538438b2d3fb395149a74a9",
+                                      "size":  1374,
+                                      "packedSize":  688
+                                  },
+                                  {
+                                      "path":  "resolution.cjs",
+                                      "sha256":  "d527929c5fca2fb1004e1bc9900c038e74c3b14670718434cfadd284646cc655",
+                                      "size":  2120,
+                                      "packedSize":  1004
+                                  },
+                                  {
+                                      "path":  "runtime/node.exe",
+                                      "sha256":  "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237",
+                                      "size":  92825416,
+                                      "packedSize":  34672162
+                                  },
+                                  {
+                                      "path":  "runtime/NODE-LICENSE.txt",
+                                      "sha256":  "148eacf7863ef4329224a29398623077200a27194aa075569faf4a0a85566ca5",
+                                      "size":  157606,
+                                      "packedSize":  24638
+                                  },
+                                  {
+                                      "path":  "SDL2.dll",
+                                      "sha256":  "d6c3e29884d1bf0d35ea10f5e39e4fd4ac1681dc5c7e6eaa792fa78c79c2506b",
+                                      "size":  1586176,
+                                      "packedSize":  608372
+                                  },
+                                  {
+                                      "path":  "sensors.cjs",
+                                      "sha256":  "48ca87e23535277e736459597a601aae309b856ca76cc4bca12717649ccfcb28",
+                                      "size":  1642,
+                                      "packedSize":  838
+                                  },
+                                  {
+                                      "path":  "server.cjs",
+                                      "sha256":  "085ee09aebe2239bad721969b9f0d184f9d31ed8f391ff6d53c5d0308f4a7e2e",
+                                      "size":  21490,
+                                      "packedSize":  6252
+                                  },
+                                  {
+                                      "path":  "SHA256SUMS.json",
+                                      "sha256":  "2bf698ddb652748ca205923f38c073818b495e42b330407f0e7413fd08417300",
+                                      "size":  17774,
+                                      "packedSize":  8615
+                                  },
+                                  {
+                                      "path":  "share-recall.cjs",
+                                      "sha256":  "a53bf4acacb0a0a9c7fb7165e729decb2a8cfa817d6cf2e0f351e7ce5fb3bb83",
+                                      "size":  1214,
+                                      "packedSize":  530
+                                  },
+                                  {
+                                      "path":  "shortcut-launch.cjs",
+                                      "sha256":  "589abbb3fa6807a5a74261c323d0650742bd41da195fbb7dc40597368f6b1bc0",
+                                      "size":  925,
+                                      "packedSize":  572
+                                  },
+                                  {
+                                      "path":  "SpudPilot.exe",
+                                      "sha256":  "500628538d500c17876965ffbba2d19a9baa8debbf20b8bca750007c401d8090",
+                                      "size":  77824,
+                                      "packedSize":  72167
+                                  },
+                                  {
+                                      "path":  "SpudPilot.ico",
+                                      "sha256":  "77f95b374796eb1ca0bbb7aabf95d8fe05f611439dcc79ff938731ce7929f47e",
+                                      "size":  66108,
+                                      "packedSize":  65755
+                                  },
+                                  {
+                                      "path":  "spudpilot-logo.svg",
+                                      "sha256":  "bccd7538306ce93dee1428bb0846390c44c9c3c37bcc2d8d63218a2608d8f138",
+                                      "size":  3289,
+                                      "packedSize":  1318
+                                  },
+                                  {
+                                      "path":  "spudrun-game.cjs",
+                                      "sha256":  "728eb5a7a671d238f3542c320ed98cad05fb7a161cb3a3c792cd8500293b8991",
+                                      "size":  2769,
+                                      "packedSize":  1429
+                                  },
+                                  {
+                                      "path":  "START-HERE.txt",
+                                      "sha256":  "14654096330d18314b3d4899c2a8f8c6a7842a2fe2ae0fbe1bf7738e57ef9cd7",
+                                      "size":  7503,
+                                      "packedSize":  3533
+                                  },
+                                  {
+                                      "path":  "Start-SpudPilot.cmd",
+                                      "sha256":  "8134f1a530ffbeb45c80bee5f24482ee3694b90fb0e0220e43a74909152dcd7a",
+                                      "size":  42,
+                                      "packedSize":  62
+                                  },
+                                  {
+                                      "path":  "startup.cjs",
+                                      "sha256":  "4eb9c7176fe7287c6c06b5e5d3bbf26bf9d6fda5b9d4cdaec6f3d75fe41d01a9",
+                                      "size":  1061,
+                                      "packedSize":  574
+                                  },
+                                  {
+                                      "path":  "steam.cjs",
+                                      "sha256":  "f08c75bc55e1b810a2369347f685cb7edcbdf24feff78411abd0e85105d57140",
+                                      "size":  8828,
+                                      "packedSize":  3188
+                                  },
+                                  {
+                                      "path":  "style.css",
+                                      "sha256":  "8f29fc0ab20afc8dac646338c7306c3549863396786f10f23ee6b8ae1fc5985b",
+                                      "size":  49500,
+                                      "packedSize":  12137
+                                  },
+                                  {
+                                      "path":  "theme-init.js",
+                                      "sha256":  "e86ce1b2b7eaff06cd130950071347fde3b9897930d8687c5312ce8abf8ab4be",
+                                      "size":  197,
+                                      "packedSize":  148
+                                  },
+                                  {
+                                      "path":  "THIRD-PARTY-NOTICES.txt",
+                                      "sha256":  "d0184334c9b4a0bc8121bab6fb701f11e25ceebf766039dc1b5317a9ce9e2543",
+                                      "size":  493,
+                                      "packedSize":  338
+                                  },
+                                  {
+                                      "path":  "tools/AppIcon.exe",
+                                      "sha256":  "4bfe6136d61568df261b579f49142c8cfbe0764327cd64e7a73288e237a2a2b3",
+                                      "size":  4608,
+                                      "packedSize":  1793
+                                  },
+                                  {
+                                      "path":  "tools/AppLauncher.exe",
+                                      "sha256":  "0f6b35e827d904f58f5e65f8a7d17fbe5fa72fcac0b9ba5ecaaf0d1568d279ef",
+                                      "size":  17920,
+                                      "packedSize":  8231
+                                  },
+                                  {
+                                      "path":  "tools/BraveBrowserSetup.exe",
+                                      "sha256":  "6f27dffcef13d17f74d8f559ebc6d4303c1dff0512e8ccf75a1f954604fd821a",
+                                      "size":  1278304,
+                                      "packedSize":  1178147
+                                  },
+                                  {
+                                      "path":  "tools/BrowserLauncher.exe",
+                                      "sha256":  "04b3dcb4c408686780f207e5c0aca968e241e1f2a3050b8987513ad72413dc59",
+                                      "size":  14336,
+                                      "packedSize":  6970
+                                  },
+                                  {
+                                      "path":  "tools/controller/ControllerBridge-SpudPilot.exe",
+                                      "sha256":  "5ce471e46020edc6f1e5306104dcdf15bad8d8974493b7a2196308e3e8480e13",
+                                      "size":  31232,
+                                      "packedSize":  15474
+                                  },
+                                  {
+                                      "path":  "tools/controller/KeyboardLayout.dll",
+                                      "sha256":  "e3790b9cfdca32e7b0e6718b89b9f0a5a708fa0ac58a6bebce52fecf9157c292",
+                                      "size":  6656,
+                                      "packedSize":  2793
+                                  },
+                                  {
+                                      "path":  "tools/controller/README-PS4.txt",
+                                      "sha256":  "b3fc3ebf2a9bb830239160dfa0bbbae192fd80bfc52a29ed88acf70cec59dcea",
+                                      "size":  1783,
+                                      "packedSize":  1018
+                                  },
+                                  {
+                                      "path":  "tools/controller/README-SDL.txt",
+                                      "sha256":  "f17d8919136f9627468b4dffbd7bddd188ef2aaa8ed21914d2107d1c759e99d7",
+                                      "size":  433,
+                                      "packedSize":  275
+                                  },
+                                  {
+                                      "path":  "tools/controller/SDL2.dll",
+                                      "sha256":  "d6c3e29884d1bf0d35ea10f5e39e4fd4ac1681dc5c7e6eaa792fa78c79c2506b",
+                                      "size":  1586176,
+                                      "packedSize":  608372
+                                  },
+                                  {
+                                      "path":  "tools/controller/SDL2-LICENSE.txt",
+                                      "sha256":  "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127",
+                                      "size":  884,
+                                      "packedSize":  502
+                                  },
+                                  {
+                                      "path":  "tools/CursorFallback.cs",
+                                      "sha256":  "607e3fb62a56b5855ee31e21c8136315f3c912af34b7f18cb682fd25d31d0531",
+                                      "size":  3820,
+                                      "packedSize":  1415
+                                  },
+                                  {
+                                      "path":  "tools/CursorFallback.exe",
+                                      "sha256":  "63bb5ae93bf07b74413e0946ab2f1f89855a7d42c073cecf6608f6795c80d8a0",
+                                      "size":  7168,
+                                      "packedSize":  3363
+                                  },
+                                  {
+                                      "path":  "tools/DisplayWindow.exe",
+                                      "sha256":  "1791acd66432d00e263d9177a06b9e3f16efe46c8492a7094830a3b3c8d528a7",
+                                      "size":  15872,
+                                      "packedSize":  7302
+                                  },
+                                  {
+                                      "path":  "tools/ExplorerLauncher.exe",
+                                      "sha256":  "1061f548e31548ae48800d845698b33cf0e7aa7bde3e29e8e42b7896d56c2a34",
+                                      "size":  11776,
+                                      "packedSize":  5698
+                                  },
+                                  {
+                                      "path":  "tools/NetworkStats.exe",
+                                      "sha256":  "f09b80d59178deae2adff4658f8c4cd94ab0e2f6e3b358686d98d7b92df644f5",
+                                      "size":  7680,
+                                      "packedSize":  3450
+                                  },
+                                  {
+                                      "path":  "tools/PickApplication.cs",
+                                      "sha256":  "77a026e225bf5e9add911c0b34afc289471895a63b683cdac2a90ad24e323699",
+                                      "size":  2053,
+                                      "packedSize":  804
+                                  },
+                                  {
+                                      "path":  "tools/PickApplication.exe",
+                                      "sha256":  "b73c71d74b7ff31432057b79fd673e6fcda0fd83b27656f1e8cb5baf0a1b3920",
+                                      "size":  7680,
+                                      "packedSize":  3204
+                                  },
+                                  {
+                                      "path":  "tools/recorder/avcodec-63.dll",
+                                      "sha256":  "1574351a2a2bf8d97a365a20292cc2e8fd9a951da366f9bed12573ba33b74e25",
+                                      "size":  91137024,
+                                      "packedSize":  38041183
+                                  },
+                                  {
+                                      "path":  "tools/recorder/avdevice-63.dll",
+                                      "sha256":  "6e326323cebaccf082b86e72478723cfa6eabab719dfb080a6c7db1733ffa9c7",
+                                      "size":  4948480,
+                                      "packedSize":  1865172
+                                  },
+                                  {
+                                      "path":  "tools/recorder/avfilter-12.dll",
+                                      "sha256":  "fc6ab3d3711e4a1236c1420b2c39c52149b2c57251a875b2ee420a921974a1d5",
+                                      "size":  31540736,
+                                      "packedSize":  13181785
+                                  },
+                                  {
+                                      "path":  "tools/recorder/avformat-63.dll",
+                                      "sha256":  "e3b1f52b739b762815c40926c7bcf629cf42bdf495bd4c8c3fe0b83c0ea0e63c",
+                                      "size":  22770176,
+                                      "packedSize":  10323402
+                                  },
+                                  {
+                                      "path":  "tools/recorder/avutil-61.dll",
+                                      "sha256":  "4cdc6e4baa8e979609e4710ad0ff8b594f07f7ba730501d0b5e117bd39ddbe59",
+                                      "size":  3016704,
+                                      "packedSize":  1160056
+                                  },
+                                  {
+                                      "path":  "tools/recorder/ffmpeg.exe",
+                                      "sha256":  "91e7d5b216a896b0aec190a1e1b5f1a46590c6026294f735e0c40a1b82f311c0",
+                                      "size":  540160,
+                                      "packedSize":  263275
+                                  },
+                                  {
+                                      "path":  "tools/recorder/FFMPEG-LICENSE.txt",
+                                      "sha256":  "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+                                      "size":  7651,
+                                      "packedSize":  2635
+                                  },
+                                  {
+                                      "path":  "tools/recorder/ffprobe.exe",
+                                      "sha256":  "82abe5025645127c2688bf6cae003bc38c639e62b4f2d4294061843547bbdd67",
+                                      "size":  229888,
+                                      "packedSize":  101529
+                                  },
+                                  {
+                                      "path":  "tools/recorder/NAudio.Core.dll",
+                                      "sha256":  "fcf493fc47a2f478a65303886b975fbdbf714cbb1f2d79f7fce97e4bb16b01a8",
+                                      "size":  187904,
+                                      "packedSize":  81320
+                                  },
+                                  {
+                                      "path":  "tools/recorder/NAudio.Wasapi.dll",
+                                      "sha256":  "618ef0e49d64e7a66dfe64bbf6ae81705b9d9683d8a9f321e5c3024d666bdf82",
+                                      "size":  179200,
+                                      "packedSize":  75588
+                                  },
+                                  {
+                                      "path":  "tools/recorder/NAUDIO-LICENSE.txt",
+                                      "sha256":  "303e01786b271eb464b3f43d18a375f2f17d37bc708a37c2fdf45b289fb5bfaa",
+                                      "size":  1059,
+                                      "packedSize":  628
+                                  },
+                                  {
+                                      "path":  "tools/recorder/swresample-7.dll",
+                                      "sha256":  "e17f954cb635a7f68349fe316da22604937c288b2271414c33f0bfdac42a9ae9",
+                                      "size":  734720,
+                                      "packedSize":  335264
+                                  },
+                                  {
+                                      "path":  "tools/recorder/swscale-10.dll",
+                                      "sha256":  "485db242b860767199cb27014ed36bb10bd34dae65996a159e7c4a574e31a9aa",
+                                      "size":  2332160,
+                                      "packedSize":  802680
+                                  },
+                                  {
+                                      "path":  "tools/recorder/THIRD-PARTY.txt",
+                                      "sha256":  "f6d8f552c22d774e51ed70f2f5c7329b1d68c7b1a3679d3f41e82893215ff2dd",
+                                      "size":  232,
+                                      "packedSize":  185
+                                  },
+                                  {
+                                      "path":  "tools/recorder/WindowReplay.cs",
+                                      "sha256":  "eff565a21a5fc09dea0f07d40f4e02d726a5c8530d9e323ab4236e0eadf0665e",
+                                      "size":  8845,
+                                      "packedSize":  3445
+                                  },
+                                  {
+                                      "path":  "tools/recorder/WindowReplay.exe",
+                                      "sha256":  "06530af0ed467f03e4aa87fb0459fdaa5c5964781685f23d356291ce2a9299cd",
+                                      "size":  20480,
+                                      "packedSize":  9547
+                                  },
+                                  {
+                                      "path":  "tools/ReplayHotkey.cs",
+                                      "sha256":  "e0e9e5eef3846d31710181b108e5497c739879c767afca9c75391169352c6372",
+                                      "size":  1463,
+                                      "packedSize":  784
+                                  },
+                                  {
+                                      "path":  "tools/ReplayHotkey.exe",
+                                      "sha256":  "83e4c56882f48a6b2fcd079f96644d04fd1f2c322663884164e62db828f6ddbf",
+                                      "size":  5632,
+                                      "packedSize":  2419
+                                  },
+                                  {
+                                      "path":  "tools/ReplayNotice.cs",
+                                      "sha256":  "695d07b74d6e99618d2ddf437c21aa4ab4fb366d7f32467399e4196c958440d1",
+                                      "size":  1109,
+                                      "packedSize":  674
+                                  },
+                                  {
+                                      "path":  "tools/ReplayNotice.exe",
+                                      "sha256":  "a32164c47ac1e6fbc3bbb68128c80cda7eef4252c2ac83b129444425365befc5",
+                                      "size":  5632,
+                                      "packedSize":  2568
+                                  },
+                                  {
+                                      "path":  "tools/Resolution.exe",
+                                      "sha256":  "55c1f60ed4d81746ab055a8c7288384d9c4488d32630eff62a8082e2168bdf26",
+                                      "size":  11776,
+                                      "packedSize":  5442
+                                  },
+                                  {
+                                      "path":  "tools/SettingsLauncher.exe",
+                                      "sha256":  "959fee2f62ecf5f89fd4a1d2262aa0d905e66b45a480eb0f236d970e382bc0f4",
+                                      "size":  13312,
+                                      "packedSize":  6374
+                                  },
+                                  {
+                                      "path":  "tools/SpudPilotForeground.cs",
+                                      "sha256":  "874e839701ff4bea8ecec770cb18901a5d73201a13563f089d0a99d68c4b7b25",
+                                      "size":  1214,
+                                      "packedSize":  598
+                                  },
+                                  {
+                                      "path":  "tools/SpudPilotForeground.exe",
+                                      "sha256":  "72988621c3dfe31ac63ed0e597d3ba651580651548fb7b60e5beaa33dcecf911",
+                                      "size":  4608,
+                                      "packedSize":  1961
+                                  },
+                                  {
+                                      "path":  "tools/SpudPilotRecall.cs",
+                                      "sha256":  "d35f1c8d8d86b3c45884ab30c4152b903305aa7f2d2d51fe9268fd7efafaaacd",
+                                      "size":  5443,
+                                      "packedSize":  1695
+                                  },
+                                  {
+                                      "path":  "tools/SpudPilotRecall.exe",
+                                      "sha256":  "6cf300b119cd99f607cc5a1c688bd6f6195fd8bafc77f4fd57b4b5ba221bc9b2",
+                                      "size":  8192,
+                                      "packedSize":  3649
+                                  },
+                                  {
+                                      "path":  "tools/StoreAppLauncher.exe",
+                                      "sha256":  "d85ef63f263896c9b41001022b739a8589b7379d9ddbdfd1c8dc4d065f0fa529",
+                                      "size":  11264,
+                                      "packedSize":  5730
+                                  },
+                                  {
+                                      "path":  "tools/TaskbarIcon.exe",
+                                      "sha256":  "fef1fe0c365b59e8f4b6076c7e42842a3e91b452d7b31fbf6e0d8ad4b1db4dab",
+                                      "size":  8704,
+                                      "packedSize":  4214
+                                  },
+                                  {
+                                      "path":  "tools/VideoLauncher.cs",
+                                      "sha256":  "1688dd5d87ad4796c74fc118865e84d4eec966aa73bb7c309d0a13c45e4835b2",
+                                      "size":  6748,
+                                      "packedSize":  2282
+                                  },
+                                  {
+                                      "path":  "tools/VideoLauncher.exe",
+                                      "sha256":  "ced11913197934ea9d5f1c7c2c9ab32faa85937eb80a8408abbf580561f63141",
+                                      "size":  10240,
+                                      "packedSize":  4829
+                                  },
+                                  {
+                                      "path":  "tools/WindowCards.cs",
+                                      "sha256":  "1f07a86a53a4c4f7e129298c72fa55968444e17069996c81d22ffa03f6f881b0",
+                                      "size":  7292,
+                                      "packedSize":  2445
+                                  },
+                                  {
+                                      "path":  "tools/WindowCards.exe",
+                                      "sha256":  "2b3f5e045040f0f4d3f86995db9dcad375ff26752f9c7a49b712ab07f56866f1",
+                                      "size":  13824,
+                                      "packedSize":  6472
+                                  },
+                                  {
+                                      "path":  "tools/xbox/SDL2.dll",
+                                      "sha256":  "d6c3e29884d1bf0d35ea10f5e39e4fd4ac1681dc5c7e6eaa792fa78c79c2506b",
+                                      "size":  1586176,
+                                      "packedSize":  608372
+                                  },
+                                  {
+                                      "path":  "tools/xbox/SDL2-LICENSE.txt",
+                                      "sha256":  "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127",
+                                      "size":  884,
+                                      "packedSize":  502
+                                  },
+                                  {
+                                      "path":  "tools/xbox/SOURCES.txt",
+                                      "sha256":  "941d2fdad83dd3da7c02fad8949098e0723245ae8942ac4afe2856230666956a",
+                                      "size":  422,
+                                      "packedSize":  314
+                                  },
+                                  {
+                                      "path":  "tools/xbox/ViGEmClient.dll",
+                                      "sha256":  "5fd323a2ddb39e2966d55eb595b782ba1a5e71b01db07b3a780d9b242fe6dace",
+                                      "size":  141312,
+                                      "packedSize":  69212
+                                  },
+                                  {
+                                      "path":  "tools/xbox/ViGEmClient-LICENSE.txt",
+                                      "sha256":  "445b3bccd103d39cab7e9b276dd966d60269cf5c44b4b8a118e48bc4c7c4f0db",
+                                      "size":  1084,
+                                      "packedSize":  664
+                                  },
+                                  {
+                                      "path":  "tools/xbox/XboxBridge.cs",
+                                      "sha256":  "750ff635a67215fc60b5bdde2970b57f9dd2734ef760e9ccb68e074798d9992d",
+                                      "size":  8252,
+                                      "packedSize":  2308
+                                  },
+                                  {
+                                      "path":  "tools/xbox/XboxBridge.exe",
+                                      "sha256":  "e133b18160754037c9e8fe2700c3d60952a9ef771e2c9f66d73b5ffb31a8406b",
+                                      "size":  12800,
+                                      "packedSize":  5955
+                                  },
+                                  {
+                                      "path":  "trigger-mouse.cjs",
+                                      "sha256":  "a2ddfd242f23fb1bbaa8a53ccb5533fa51c9d9e14b3715760a7aa317685d4ea6",
+                                      "size":  1250,
+                                      "packedSize":  579
+                                  },
+                                  {
+                                      "path":  "update-files.cjs",
+                                      "sha256":  "b8dfe23bca4cc672b796f474ca9c4595fddec6130c54d2b4b9205440913420cf",
+                                      "size":  3513,
+                                      "packedSize":  1504
+                                  },
+                                  {
+                                      "path":  "update-link.cjs",
+                                      "sha256":  "b9d461f0ff67510b6f169bba33563e6f668a4e030c4fa4d60a9a4ba680ab295f",
+                                      "size":  915,
+                                      "packedSize":  587
+                                  },
+                                  {
+                                      "path":  "update-protocol.cjs",
+                                      "sha256":  "885d30e87ecad4fc9eacf7ed3278b7348d4038a09fa40d6a27cdd69cff857d3f",
+                                      "size":  896,
+                                      "packedSize":  551
+                                  },
+                                  {
+                                      "path":  "updates.cjs",
+                                      "sha256":  "d6d2e4414729a678de908cebd592138d8ab05ebd2ad720c11911e6de086de595",
+                                      "size":  7598,
+                                      "packedSize":  2929
+                                  },
+                                  {
+                                      "path":  "updates-config.json",
+                                      "sha256":  "b8997ddea1172bebeeb2477fbbf62b5e31a3adf37d1039177cf079ebf56b39a3",
+                                      "size":  109,
+                                      "packedSize":  104
+                                  },
+                                  {
+                                      "path":  "version.json",
+                                      "sha256":  "6d70c3c61b32bc655ef8f67f655ca33feb59f2347fea1126b55fe7cd248fa010",
+                                      "size":  172,
+                                      "packedSize":  141
+                                  },
+                                  {
+                                      "path":  "video-captures.cjs",
+                                      "sha256":  "14efa013b7ebd76f99bb826587d077aca2e50e977867a44249af4339f4f2541b",
+                                      "size":  3177,
+                                      "packedSize":  1550
+                                  },
+                                  {
+                                      "path":  "VIDEO-CAPTURES.txt",
+                                      "sha256":  "766be3fb4e7d7b388c1a9472aef994b418183c47b2254bf863855eedcac5f89a",
+                                      "size":  2017,
+                                      "packedSize":  1043
+                                  },
+                                  {
+                                      "path":  "whatsapp.cjs",
+                                      "sha256":  "0bfe4d577dc1079ec1fc70ab4d2edf78bb29f8200d24e5226b734a45aa92bbf0",
+                                      "size":  2346,
+                                      "packedSize":  1142
+                                  },
+                                  {
+                                      "path":  "WindowsStartup.ps1",
+                                      "sha256":  "e539c3f8d55b4c23584b5ec9b2b5398d5ff92a54fbf6ff62108f61e9ab995972",
+                                      "size":  5582,
+                                      "packedSize":  1863
+                                  },
+                                  {
+                                      "path":  "windows-tools.cjs",
+                                      "sha256":  "d8ad17e4f63cfb566b567d2b910e31541345a02b511003ec6d7ac4e92f799c99",
+                                      "size":  2218,
+                                      "packedSize":  1030
+                                  },
+                                  {
+                                      "path":  "xbox-controller.cjs",
+                                      "sha256":  "b98c1d010f4bc25be65e5446ccdbade5bd7299fe1cccd9e8d89ab6fa99258b88",
+                                      "size":  2776,
+                                      "packedSize":  1147
+                                  }
+                              ]
+                }
 }
