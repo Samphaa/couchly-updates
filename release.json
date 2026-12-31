@@ -1,10 +1,10 @@
-{
+﻿{
     "release":  {
                     "product":  "SpudPilot",
-                    "version":  "1.2.175",
-                    "size":  131906507,
-                    "sha256":  "5d7ab25ccb7a4a089ad69585690c0a903fc8af9deb136897685c5c1573381d6b",
-                    "notes":  "SpudPilot 1.2.175 makes controller scrolling repeat at a steady cadence with smaller wheel steps.",
+                    "version":  "1.2.176",
+                    "size":  131907367,
+                    "sha256":  "6f54f4d25d657b79e3b07ecf6744b0e978dfb349b0478fe0db8530caf9aa06e8",
+                    "notes":  "SpudPilot 1.2.176 adds a live Now Playing indicator in Games and smoother return from games.",
                     "files":  [
                                   {
                                       "path":  "activation-store.cjs",
@@ -14,9 +14,9 @@
                                   },
                                   {
                                       "path":  "app.js",
-                                      "sha256":  "997faa96b30a238fffb7fb55d15d0026751ac1a18814e663b991a90dfff01c10",
-                                      "size":  56415,
-                                      "packedSize":  15693
+                                      "sha256":  "6052b0d49c7d99ce20aba11f4369a6d5a99010f29ff149966b11554c07508800",
+                                      "size":  57472,
+                                      "packedSize":  15967
                                   },
                                   {
                                       "path":  "app-catalog.cjs",
@@ -410,9 +410,9 @@
                                   },
                                   {
                                       "path":  "index.html",
-                                      "sha256":  "0b0a38f9eba81b03716a1e5549fbfe9bc6dd2a9e251347985449a2705c6d6e01",
-                                      "size":  23096,
-                                      "packedSize":  6284
+                                      "sha256":  "fb720caf57c3b9befce5d269ee6cd8c7aeaa598f500f0e4a95c89a1c1bd32ea8",
+                                      "size":  23303,
+                                      "packedSize":  6340
                                   },
                                   {
                                       "path":  "installed-apps.cjs",
@@ -482,9 +482,9 @@
                                   },
                                   {
                                       "path":  "open-windows.cjs",
-                                      "sha256":  "4245390a4bbbdecfe0b7fa55294365a9411f8e175c1657daf8a5f77b7af26eb7",
-                                      "size":  2635,
-                                      "packedSize":  1163
+                                      "sha256":  "046ff4a5e939be2465484deaf6b2552886cce63b066392cdc888687d395f3958",
+                                      "size":  3591,
+                                      "packedSize":  1464
                                   },
                                   {
                                       "path":  "open-windows.js",
@@ -524,9 +524,9 @@
                                   },
                                   {
                                       "path":  "RELEASE-NOTES.txt",
-                                      "sha256":  "4fc8e2a93db2f81dbf121593c6bfd5aef4117d924ebf52b4b3a71e0566ed361b",
-                                      "size":  221,
-                                      "packedSize":  185
+                                      "sha256":  "9f87ed9c0d82e200aef64c7d5b28049ba7226d77311c83cc73b22557bde1f054",
+                                      "size":  353,
+                                      "packedSize":  265
                                   },
                                   {
                                       "path":  "replay-hotkey.cjs",
@@ -584,15 +584,9 @@
                                   },
                                   {
                                       "path":  "server.cjs",
-                                      "sha256":  "085ee09aebe2239bad721969b9f0d184f9d31ed8f391ff6d53c5d0308f4a7e2e",
-                                      "size":  21490,
-                                      "packedSize":  6252
-                                  },
-                                  {
-                                      "path":  "SHA256SUMS.json",
-                                      "sha256":  "2bf698ddb652748ca205923f38c073818b495e42b330407f0e7413fd08417300",
-                                      "size":  17774,
-                                      "packedSize":  8615
+                                      "sha256":  "8736e45e2f3306f4447f15abc3a0d59c2cf43678cebadbfa60bf8bfc7fcbdadd",
+                                      "size":  21621,
+                                      "packedSize":  6270
                                   },
                                   {
                                       "path":  "share-recall.cjs",
@@ -656,9 +650,9 @@
                                   },
                                   {
                                       "path":  "style.css",
-                                      "sha256":  "8f29fc0ab20afc8dac646338c7306c3549863396786f10f23ee6b8ae1fc5985b",
-                                      "size":  49500,
-                                      "packedSize":  12137
+                                      "sha256":  "7baf96646a7e1d9092779ab64643f72b727782091f975c6d73827ee2898947ce",
+                                      "size":  50716,
+                                      "packedSize":  12374
                                   },
                                   {
                                       "path":  "theme-init.js",
@@ -920,15 +914,15 @@
                                   },
                                   {
                                       "path":  "tools/SpudPilotRecall.cs",
-                                      "sha256":  "d35f1c8d8d86b3c45884ab30c4152b903305aa7f2d2d51fe9268fd7efafaaacd",
-                                      "size":  5443,
-                                      "packedSize":  1695
+                                      "sha256":  "d87ab251a6ed48fd20b58f0807345afde644400c93d544852b6aa074d4c97a5d",
+                                      "size":  5216,
+                                      "packedSize":  1657
                                   },
                                   {
                                       "path":  "tools/SpudPilotRecall.exe",
-                                      "sha256":  "6cf300b119cd99f607cc5a1c688bd6f6195fd8bafc77f4fd57b4b5ba221bc9b2",
-                                      "size":  8192,
-                                      "packedSize":  3649
+                                      "sha256":  "90b3bc591609008c92c73f23839d061a43773ab10581f93dee4021351ab6cec5",
+                                      "size":  7680,
+                                      "packedSize":  3599
                                   },
                                   {
                                       "path":  "tools/StoreAppLauncher.exe",
@@ -956,15 +950,15 @@
                                   },
                                   {
                                       "path":  "tools/WindowCards.cs",
-                                      "sha256":  "1f07a86a53a4c4f7e129298c72fa55968444e17069996c81d22ffa03f6f881b0",
-                                      "size":  7292,
-                                      "packedSize":  2445
+                                      "sha256":  "08d01e442b175b13ba544211b0d48f5eab4280e114551546e561688ecc491212",
+                                      "size":  7226,
+                                      "packedSize":  2438
                                   },
                                   {
                                       "path":  "tools/WindowCards.exe",
-                                      "sha256":  "2b3f5e045040f0f4d3f86995db9dcad375ff26752f9c7a49b712ab07f56866f1",
+                                      "sha256":  "84b10b495f66e87361a2fd635743d79d3b9a51525ff823c301afbfb376d2b800",
                                       "size":  13824,
-                                      "packedSize":  6472
+                                      "packedSize":  6457
                                   },
                                   {
                                       "path":  "tools/xbox/SDL2.dll",
@@ -1046,9 +1040,9 @@
                                   },
                                   {
                                       "path":  "version.json",
-                                      "sha256":  "6d70c3c61b32bc655ef8f67f655ca33feb59f2347fea1126b55fe7cd248fa010",
-                                      "size":  172,
-                                      "packedSize":  141
+                                      "sha256":  "c44fb2b53bc2ba36be32be567d13b0781916bcf757c2f423e65db09c33c002bc",
+                                      "size":  193,
+                                      "packedSize":  145
                                   },
                                   {
                                       "path":  "video-captures.cjs",
@@ -1085,6 +1079,12 @@
                                       "sha256":  "b98c1d010f4bc25be65e5446ccdbade5bd7299fe1cccd9e8d89ab6fa99258b88",
                                       "size":  2776,
                                       "packedSize":  1147
+                                  },
+                                  {
+                                      "path":  "SHA256SUMS.json",
+                                      "sha256":  "66a005dc3a191d48ba0d0c901502ea32f0255d86f1369130fb38a6609a4761c9",
+                                      "size":  17779,
+                                      "packedSize":  8615
                                   }
                               ]
                 }
